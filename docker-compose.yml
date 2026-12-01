@@ -1,6 +1,6 @@
 # Acadmy en local, tout-en-un, en rechargement à chaud : base, API et front.
 #
-#   docker compose up            → http://localhost:8080
+#   docker compose up            → http://localhost:8088
 #
 # Au premier lancement, l'API crée le compte de démonstration (demo@acadmy.local / acadmy-demo)
 # et importe les cours du dossier courses/. Les sources sont montées : une modification
@@ -48,8 +48,8 @@ services:
     environment:
       NODE_ENV: development
       DATABASE_URL: postgresql://acadmy:acadmy@db:5432/acadmy
-      BETTER_AUTH_URL: http://localhost:8080
-      WEB_ORIGIN: http://localhost:8080,http://127.0.0.1:8080
+      BETTER_AUTH_URL: http://localhost:8088
+      WEB_ORIGIN: http://localhost:8088,http://127.0.0.1:8088
       HOST: 0.0.0.0
       PORT: 3100
       UPLOAD_DIR: /data/uploads
@@ -90,7 +90,7 @@ services:
       - ./packages/core/src:/app/packages/core/src
     command: ["vite", "--host", "0.0.0.0"]
     ports:
-      - "127.0.0.1:8080:5173"
+      - "127.0.0.1:8088:5173"
 
 volumes:
   acadmy_db:
