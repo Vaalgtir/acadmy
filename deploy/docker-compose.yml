@@ -17,8 +17,10 @@ services:
     networks: [internal]
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U acadmy -d acadmy"]
-      interval: 5s
-      retries: 20
+      interval: 10s
+      start_period: 30s
+      start_interval: 1s
+      retries: 5
 
   api:
     image: ghcr.io/vaalgtir/acadmy-api:${IMAGE_TAG:-latest}
@@ -42,8 +44,9 @@ services:
     healthcheck:
       test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3100/api/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
       interval: 10s
-      start_period: 40s
-      retries: 10
+      start_period: 60s
+      start_interval: 1s
+      retries: 5
 
   web:
     image: ghcr.io/vaalgtir/acadmy-web:${IMAGE_TAG:-latest}
@@ -58,7 +61,9 @@ services:
     healthcheck:
       test: ["CMD", "wget", "-qO-", "http://127.0.0.1/api/health"]
       interval: 10s
-      retries: 10
+      start_period: 20s
+      start_interval: 1s
+      retries: 5
 
 
 
