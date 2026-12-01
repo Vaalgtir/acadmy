@@ -16,7 +16,7 @@ COPY packages/core/package.json packages/core/
 
 # ---------- Dev : dépendances complètes ; les sources sont montées par docker-compose.yml ----------
 FROM base AS dev
-ENV PATH=/app/node_modules/.bin:$PATH
+ENV PATH=/app/apps/api/node_modules/.bin:/app/node_modules/.bin:$PATH
 RUN npm ci --no-audit --no-fund
 COPY . .
 
@@ -35,7 +35,7 @@ ENV NODE_ENV=production \
     PORT=3100 \
     UPLOAD_DIR=/data/uploads \
     GUIDE_PATH=/app/docs/ENSEIGNANT-IA.md \
-    PATH=/app/node_modules/.bin:$PATH
+    PATH=/app/apps/api/node_modules/.bin:/app/node_modules/.bin:$PATH
 RUN npm ci --omit=dev --no-audit --no-fund -w @acadmy/api && npm cache clean --force \
   && mkdir -p /data/uploads && chown node:node /data/uploads
 COPY apps/api/prisma apps/api/prisma
