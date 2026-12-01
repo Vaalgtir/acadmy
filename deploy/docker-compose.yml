@@ -1,0 +1,73 @@
+# Production (Coolify) : base, API et front Caddy. Aucun port publié : Traefik joint « web » par le réseau Docker.
+# Chemins relatifs depuis le dossier de base /deploy de Coolify (voir deploy/README.md).
+name: acadmy
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: acadmy
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Mot de passe de la base (openssl rand -hex 24)}
+      POSTGRES_DB: acadmy
+    volumes:
+      - db:/var/lib/postgresql/data
+      - backups:/backups
+    networks: [internal]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U acadmy -d acadmy"]
+      interval: 5s
+      retries: 20
+
+  api:
+    build:
+      context: ..
+      target: api
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://acadmy:${POSTGRES_PASSWORD:?}@db:5432/acadmy
+      BETTER_AUTH_SECRET: ${BETTER_AUTH_SECRET:?Secret d'authentification (openssl rand -hex 32)}
+      BETTER_AUTH_URL: https://${APP_DOMAIN:?Domaine public, ex. acadmy.doug-apes.fr}
+      WEB_ORIGIN: https://${APP_DOMAIN}
+      ADMIN_EMAILS: ${ADMIN_EMAILS:-}
+      SIGNUP_ENABLED: ${SIGNUP_ENABLED:-true}
+      # Cloudflare → Traefik → Caddy → API
+      TRUST_PROXY: 3
+    volumes:
+      - uploads:/data/uploads
+    networks: [internal]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3100/api/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 10s
+      start_period: 40s
+      retries: 10
+
+  web:
+    build:
+      context: ..
+      target: web
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    expose:
+      - "80"
+    networks: [internal, default]
+    healthcheck:
+      test: ["CMD", "wget", "-qO-", "http://127.0.0.1/api/health"]
+      interval: 10s
+      retries: 10
+
+
+
+volumes:
+  db:
+  backups:
+  uploads:
+
+networks:
+  internal:
+    internal: true
