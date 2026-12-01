@@ -1,0 +1,320 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-01T11:00:00Z"
+ },
+ "title": "Acadmy — maquette",
+ "launch": {
+  "view": "canvas",
+  "page": "v3"
+ },
+ "pages": [
+  {
+   "id": "v3",
+   "name": "V3 — Sobre"
+  },
+  {
+   "id": "v2",
+   "name": "V2 — Gribouille"
+  },
+  {
+   "id": "v1",
+   "name": "V1 (archivée)"
+  }
+ ],
+ "boards": {
+  "Gribouille.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1040,
+   "title": "Gribouille et identité",
+   "page": "v2"
+  },
+  "Mascotte.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 240,
+   "h": 240,
+   "title": "Composant Mascotte",
+   "page": "v2"
+  },
+  "Home2.dc.html": {
+   "x": 0,
+   "y": 1440,
+   "w": 1440,
+   "h": 3500,
+   "title": "Homepage V2",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v2"
+  },
+  "Accueil2.dc.html": {
+   "x": 0,
+   "y": 5340,
+   "w": 1440,
+   "h": 1060,
+   "title": "Tableau de bord (desktop)",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v2"
+  },
+  "Retour2.dc.html": {
+   "x": 1520,
+   "y": 5340,
+   "w": 1440,
+   "h": 1060,
+   "title": "Correction (desktop)",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v2"
+  },
+  "Mobile2.dc.html": {
+   "x": 3040,
+   "y": 5340,
+   "w": 390,
+   "h": 1000,
+   "title": "Compagnon mobile",
+   "is_interactive": true,
+   "page": "v2"
+  },
+  "Main.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 4700,
+   "title": "Homepage publique",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v1"
+  },
+  "Inscription.dc.html": {
+   "x": 0,
+   "y": 5100,
+   "w": 390,
+   "h": 844,
+   "title": "Inscription",
+   "is_interactive": true,
+   "page": "v1"
+  },
+  "Bienvenue.dc.html": {
+   "x": 470,
+   "y": 5100,
+   "w": 390,
+   "h": 1080,
+   "title": "Bienvenue + encart IA",
+   "is_interactive": true,
+   "page": "v1"
+  },
+  "Accueil.dc.html": {
+   "x": 940,
+   "y": 5100,
+   "w": 390,
+   "h": 1240,
+   "title": "Tableau de bord",
+   "is_interactive": true,
+   "page": "v1"
+  },
+  "Semaine.dc.html": {
+   "x": 1410,
+   "y": 5100,
+   "w": 390,
+   "h": 1180,
+   "title": "Semaine",
+   "is_interactive": true,
+   "page": "v1"
+  },
+  "Calendrier.dc.html": {
+   "x": 1880,
+   "y": 5100,
+   "w": 390,
+   "h": 1180,
+   "title": "Calendrier",
+   "is_interactive": true,
+   "page": "v1"
+  },
+  "Rendu.dc.html": {
+   "x": 2350,
+   "y": 5100,
+   "w": 390,
+   "h": 1120,
+   "title": "Rendu (éditeur)",
+   "is_interactive": true,
+   "page": "v1"
+  },
+  "Retour.dc.html": {
+   "x": 2820,
+   "y": 5100,
+   "w": 390,
+   "h": 1240,
+   "title": "Retour de l'IA",
+   "is_interactive": true,
+   "page": "v1"
+  },
+  "Bibliotheque.dc.html": {
+   "x": 3290,
+   "y": 5100,
+   "w": 390,
+   "h": 1120,
+   "title": "Bibliothèque",
+   "is_interactive": true,
+   "page": "v1"
+  },
+  "EnseignantIA.dc.html": {
+   "x": 3760,
+   "y": 5100,
+   "w": 390,
+   "h": 1320,
+   "title": "Mon enseignant IA",
+   "is_interactive": true,
+   "page": "v1"
+  },
+  "Identite3.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 1180,
+   "title": "Identité V3",
+   "page": "v3"
+  },
+  "Illustration.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 400,
+   "h": 300,
+   "title": "Composant Illustration",
+   "page": "v3"
+  },
+  "Home3.dc.html": {
+   "x": 0,
+   "y": 1580,
+   "w": 1440,
+   "h": 3700,
+   "title": "Homepage V3",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v3"
+  },
+  "Accueil3.dc.html": {
+   "x": 0,
+   "y": 5680,
+   "w": 1440,
+   "h": 1100,
+   "title": "Tableau de bord (desktop)",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v3"
+  },
+  "Retour3.dc.html": {
+   "x": 1520,
+   "y": 5680,
+   "w": 1440,
+   "h": 1100,
+   "title": "Correction (desktop)",
+   "expand": "fill",
+   "is_interactive": true,
+   "page": "v3"
+  },
+  "Mobile3.dc.html": {
+   "x": 3040,
+   "y": 5680,
+   "w": 390,
+   "h": 980,
+   "title": "Compagnon mobile",
+   "is_interactive": true,
+   "page": "v3"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "Inscription.dc.html",
+  "Bienvenue.dc.html",
+  "Accueil.dc.html",
+  "Semaine.dc.html",
+  "Calendrier.dc.html",
+  "Rendu.dc.html",
+  "Retour.dc.html",
+  "Bibliotheque.dc.html",
+  "EnseignantIA.dc.html",
+  "Gribouille.dc.html",
+  "Mascotte.dc.html",
+  "Home2.dc.html",
+  "Accueil2.dc.html",
+  "Retour2.dc.html",
+  "Mobile2.dc.html",
+  "Identite3.dc.html",
+  "Illustration.dc.html",
+  "Home3.dc.html",
+  "Accueil3.dc.html",
+  "Retour3.dc.html",
+  "Mobile3.dc.html"
+ ],
+ "notes": {
+  "titreHome": {
+   "x": 0,
+   "y": -300,
+   "text": "Homepage (avant connexion)",
+   "kind": "title1",
+   "maxW": 1440,
+   "page": "v1"
+  },
+  "titreApp": {
+   "x": 0,
+   "y": 4800,
+   "text": "Application — parcours mobile",
+   "kind": "title1",
+   "maxW": 4150,
+   "page": "v1"
+  },
+  "titreIdentite": {
+   "x": 0,
+   "y": -300,
+   "text": "Gribouille et identité visuelle",
+   "kind": "title1",
+   "maxW": 1760,
+   "page": "v2"
+  },
+  "titreHome2": {
+   "x": 0,
+   "y": 1140,
+   "text": "Homepage",
+   "kind": "title1",
+   "maxW": 1440,
+   "page": "v2"
+  },
+  "titreApp2": {
+   "x": 0,
+   "y": 5040,
+   "text": "Application — desktop d'abord, mobile en compagnon",
+   "kind": "title1",
+   "maxW": 3430,
+   "page": "v2"
+  },
+  "titreIdentite3": {
+   "x": 0,
+   "y": -300,
+   "text": "Identité V3 : sobre, une palette, Gribouille",
+   "kind": "title1",
+   "maxW": 1920,
+   "page": "v3"
+  },
+  "titreHome3": {
+   "x": 0,
+   "y": 1280,
+   "text": "Homepage",
+   "kind": "title1",
+   "maxW": 1440,
+   "page": "v3"
+  },
+  "titreApp3": {
+   "x": 0,
+   "y": 5380,
+   "text": "Application — desktop d'abord, mobile en compagnon",
+   "kind": "title1",
+   "maxW": 3430,
+   "page": "v3"
+  }
+ },
+ "designSystems": []
+}

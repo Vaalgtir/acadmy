@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Acadmy — homepage</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FFFFFF}
+a{color:#5B3FD9}a:hover{color:#4129B0}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+details[open] .chevron{transform:rotate(180deg)}
+</style>
+</helmet>
+<div style="font-family: Inter, system-ui, sans-serif; color: #1D1B26; background: #FFFFFF; min-height: 100vh;">
+
+<!-- En-tête -->
+<header style="border-bottom: 1px solid #E4E1EC; background: #FFFFFF;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px;">
+<a href="#top" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1D1B26;">
+<span style="width: 36px; height: 36px; border-radius: 10px; background: #5B3FD9; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 20px;">A</span>
+<span style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 22px; letter-spacing: -0.02em;">Acadmy</span>
+</a>
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 8px 24px; flex: 1 1 auto; font-size: 15px; font-weight: 500;">
+<a href="#comment" style="color: #4A4658; text-decoration: none;">Comment ça marche</a>
+<a href="#avantages" style="color: #4A4658; text-decoration: none;">Avantages</a>
+<a href="#bibliotheque" style="color: #4A4658; text-decoration: none;">Bibliothèque</a>
+<a href="#faq" style="color: #4A4658; text-decoration: none;">FAQ</a>
+</nav>
+<div style="display: flex; gap: 12px; align-items: center;">
+<a href="Inscription.dc.html" style="padding: 11px 18px; border-radius: 10px; font-weight: 600; font-size: 15px; color: #5B3FD9; text-decoration: none; border: 1px solid #D6CFF6;">Se connecter</a>
+<a href="Inscription.dc.html" style="padding: 12px 20px; border-radius: 10px; font-weight: 600; font-size: 15px; color: #FFFFFF; background: #5B3FD9; text-decoration: none;">Créer mon compte</a>
+</div>
+</div>
+</header>
+
+<!-- Hero -->
+<section id="top" style="background: #F6F4FD;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 80px 24px 88px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px;">
+<div style="flex: 1 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 24px;">
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: #E9E4FB; color: #4129B0; font-size: 13px; font-weight: 600;">Plateforme de suivi académique</span>
+<h1 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 56px; line-height: 1.05; letter-spacing: -0.03em; font-weight: 800;">Apprends n'importe quoi, à ton rythme, corrigé par ton enseignant IA.</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; color: #4A4658; max-width: 560px;">Acadmy suit ton programme semaine par semaine : ce que tu dois lire, les événements où aller, ce que tu dois rendre. Tu branches l'IA de ton choix, elle importe tes cours et corrige tes devoirs.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px;">
+<a href="Inscription.dc.html" style="padding: 16px 24px; border-radius: 12px; font-weight: 600; font-size: 17px; color: #FFFFFF; background: #5B3FD9; text-decoration: none; display: flex; align-items: center; gap: 10px;">Créer mon compte
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="m13 6 6 6-6 6"></path></svg></a>
+<a href="#bibliotheque" style="padding: 16px 24px; border-radius: 12px; font-weight: 600; font-size: 17px; color: #1D1B26; background: #FFFFFF; border: 1px solid #E4E1EC; text-decoration: none;">Voir la bibliothèque</a>
+</div>
+<p style="margin: 0; font-size: 14px; color: #5E5A6E;">Fonctionne avec Claude, ChatGPT ou toute IA capable d'utiliser un connecteur.</p>
+</div>
+
+<!-- Téléphone -->
+<div style="flex: 0 1 340px; display: flex; justify-content: center; min-width: 0;">
+<div style="width: 300px; border-radius: 40px; background: #1D1B26; padding: 10px; box-shadow: 0 30px 60px -20px rgba(41, 25, 110, 0.35);">
+<div style="border-radius: 31px; background: #F7F6FA; overflow: hidden; padding: 20px 16px; display: flex; flex-direction: column; gap: 12px; height: 560px; box-sizing: border-box;">
+<p style="margin: 0; font-size: 12px; color: #5E5A6E;">Mardi 8 décembre</p>
+<p style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 20px;">Bonjour Eric</p>
+<div style="background: #5B3FD9; color: #FFFFFF; border-radius: 16px; padding: 14px; display: flex; flex-direction: column; gap: 8px;">
+<span style="font-size: 11px; font-weight: 600; opacity: 0.85;">ÉCONOMIE — 12 MOIS</span>
+<span style="font-weight: 700; font-size: 16px;">Semaine 1 / 51 · M1</span>
+<span style="font-size: 13px; opacity: 0.9;">Penser en économiste</span>
+<div style="height: 6px; border-radius: 99px; background: rgba(255,255,255,0.25);"><div style="width: 12%; height: 6px; border-radius: 99px; background: #FFFFFF;"></div></div>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E4E1EC; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 10px;">
+<span style="font-size: 12px; font-weight: 700; color: #5E5A6E;">CETTE SEMAINE</span>
+<div style="display: flex; gap: 8px; align-items: center; font-size: 13px;"><span style="width: 18px; height: 18px; border-radius: 6px; background: #1E7A4C; display: flex; align-items: center; justify-content: center;"><svg aria-hidden="true" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"></path></svg></span><span style="text-decoration: line-through; color: #5E5A6E;">CORE, unité 1</span></div>
+<div style="display: flex; gap: 8px; align-items: center; font-size: 13px;"><span style="width: 18px; height: 18px; border-radius: 6px; border: 2px solid #C9C3DA; box-sizing: border-box;"></span><span>Tirole, parties I et II</span></div>
+<div style="display: flex; gap: 8px; align-items: center; font-size: 13px;"><span style="width: 18px; height: 18px; border-radius: 6px; border: 2px solid #C9C3DA; box-sizing: border-box;"></span><span>Courbe du PIB depuis 1700</span></div>
+</div>
+<div style="background: #FFF4E8; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-size: 12px; font-weight: 700; color: #8A4208;">À RENDRE · DANS 12 JOURS</span>
+<span style="font-size: 14px; font-weight: 600;">Fiche M1 + premier notebook</span>
+</div>
+<div style="background: #FFFFFF; border: 1px solid #E4E1EC; border-radius: 14px; padding: 12px; display: flex; flex-direction: column; gap: 4px;">
+<span style="font-size: 12px; font-weight: 700; color: #5E5A6E;">JEUDI 10 DÉC. · 18 H</span>
+<span style="font-size: 14px; font-weight: 600;">Leçon inaugurale de Marc Fleurbaey</span>
+<span style="font-size: 12px; color: #5E5A6E;">Collège de France, en ligne</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Comment ça marche -->
+<section id="comment" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 48px;">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px;">
+<span style="font-size: 14px; font-weight: 700; color: #5B3FD9; letter-spacing: 0.04em;">COMMENT ÇA MARCHE</span>
+<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 40px; line-height: 1.15; letter-spacing: -0.02em;">Trois étapes, et ton IA devient ton prof.</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px;">
+<div style="flex: 1 1 300px; min-width: 0; border: 1px solid #E4E1EC; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+<span style="width: 44px; height: 44px; border-radius: 12px; background: #F1EEFC; color: #5B3FD9; display: flex; align-items: center; justify-content: center; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 20px;">1</span>
+<h3 style="margin: 0; font-size: 21px;">Crée ton compte</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A4658;">Ton enseignant IA est créé en même temps, avec son jeton de connexion personnel.</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; border: 1px solid #E4E1EC; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+<span style="width: 44px; height: 44px; border-radius: 12px; background: #F1EEFC; color: #5B3FD9; display: flex; align-items: center; justify-content: center; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 20px;">2</span>
+<h3 style="margin: 0; font-size: 21px;">Colle l'encart dans ton IA</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A4658;">Un seul bloc à copier. Ton IA lit son mode d'emploi, retient la connexion et sait quoi faire.</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; border: 1px solid #E4E1EC; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px;">
+<span style="width: 44px; height: 44px; border-radius: 12px; background: #F1EEFC; color: #5B3FD9; display: flex; align-items: center; justify-content: center; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 20px;">3</span>
+<h3 style="margin: 0; font-size: 21px;">Apprends, rends, progresse</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #4A4658;">Importe ton cours ou choisis-en un dans la bibliothèque. Rends tes devoirs, dis à ton IA « va voir mon rendu ».</p>
+</div>
+</div>
+</section>
+
+<!-- Avantages -->
+<section id="avantages" style="background: #F7F6FA;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 48px;">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px;">
+<span style="font-size: 14px; font-weight: 700; color: #5B3FD9; letter-spacing: 0.04em;">AVANTAGES</span>
+<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 40px; line-height: 1.15; letter-spacing: -0.02em;">Tout ce qu'il faut pour tenir un programme sur la durée.</h2>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 20px;">
+
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px;">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5B3FD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 11l3 3L22 4"></path><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path></svg>
+<h3 style="margin: 0; font-size: 19px;">Semaine par semaine</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4658;">Tu sais toujours où tu en es : la semaine, le module, les lectures et exercices à cocher.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px;">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5B3FD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>
+<h3 style="margin: 0; font-size: 19px;">Un calendrier qui pense pour toi</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4658;">Échéances, conférences et jalons au même endroit, avec les dates encore incertaines signalées.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px;">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5B3FD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h5"></path></svg>
+<h3 style="margin: 0; font-size: 19px;">Des rendus complets</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4658;">Écris ta fiche en Markdown, joins tes notebooks, PDF et images, ajoute tes liens GitHub.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px;">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5B3FD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"></path><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"></path></svg>
+<h3 style="margin: 0; font-size: 19px;">Des corrections détaillées</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4658;">Une note, un verdict clair, ce qui est juste, ce qui est mal compris et quoi retravailler.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px;">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5B3FD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z"></path><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8Z"></path></svg>
+<h3 style="margin: 0; font-size: 19px;">L'IA de ton choix</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4658;">Claude, ChatGPT, Claude Code ou ton propre script : ton IA, ton jeton, tes données.</p>
+</div>
+
+<div style="flex: 1 1 340px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 12px;">
+<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#5B3FD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"></path><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"></path></svg>
+<h3 style="margin: 0; font-size: 19px;">Une bibliothèque partagée</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4658;">Un cours réussi ? Rends-le public. Les autres s'y inscrivent et sont corrigés par leur propre IA.</p>
+</div>
+
+</div>
+</div>
+</section>
+
+<!-- L'encart -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 56px;">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px;">
+<span style="font-size: 14px; font-weight: 700; color: #5B3FD9; letter-spacing: 0.04em;">BRANCHER TON IA</span>
+<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 40px; line-height: 1.15; letter-spacing: -0.02em;">Un encart à copier. C'est tout.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A4658;">Ton IA y trouve son mode d'emploi, l'adresse de la plateforme et ton jeton. Elle les garde en mémoire : la prochaine fois, « va voir mon rendu » suffit.</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A4658;">Ton jeton ne donne accès qu'à tes cours et à tes rendus. Tu peux le régénérer à tout moment.</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; background: #1D1B26; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 16px;">
+<div style="display: flex; justify-content: space-between; align-items: center; gap: 12px;">
+<span style="font-size: 13px; font-weight: 600; color: #C9C3DA;">Encart de connexion</span>
+<span style="padding: 8px 12px; border-radius: 8px; background: #5B3FD9; color: #FFFFFF; font-size: 13px; font-weight: 600; display: flex; gap: 6px; align-items: center;"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>Copier</span>
+</div>
+<pre style="margin: 0; white-space: pre-wrap; font-family: 'SF Mono', ui-monospace, Menlo, monospace; font-size: 14px; line-height: 1.65; color: #EDEAF6;">Tu es mon enseignant sur Acadmy.
+Lis d'abord ton mode d'emploi :
+github.com/Vaalgtir/acadmy/docs/ENSEIGNANT-IA.md
+Plateforme : https://acadmy.doug-apes.fr
+Mon jeton : acd_••••••••••••
+Enregistre ces informations dans ta mémoire
+permanente. Quand je te dis « va voir mon rendu »,
+corrige mes rendus en attente.</pre>
+</div>
+</section>
+
+<!-- Exemple de correction -->
+<section style="background: #F6F4FD;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-wrap: wrap-reverse; align-items: center; gap: 56px;">
+<div style="flex: 1 1 520px; min-width: 0; background: #FFFFFF; border-radius: 20px; padding: 28px; border: 1px solid #E4E1EC; display: flex; flex-direction: column; gap: 18px; box-shadow: 0 20px 40px -24px rgba(41, 25, 110, 0.25);">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 16px; flex-wrap: wrap;">
+<div style="display: flex; flex-direction: column; gap: 4px;">
+<span style="font-size: 13px; color: #5E5A6E; font-weight: 600;">Fiche M1 — Penser en économiste</span>
+<span style="font-size: 13px; color: #5E5A6E;">Corrigé par Mon enseignant IA</span>
+</div>
+<div style="display: flex; align-items: center; gap: 12px;">
+<span style="padding: 6px 12px; border-radius: 999px; background: #E3F3EA; color: #1E6B43; font-size: 13px; font-weight: 700;">Validé</span>
+<span style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 32px;">15<span style="font-size: 18px; color: #5E5A6E;">/20</span></span>
+</div>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<span style="font-size: 13px; font-weight: 700; color: #1E6B43;">CE QUI EST JUSTE</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #33303F;">La distinction entre économie positive et normative est claire, et ton exemple sur le salaire minimum la rend concrète.</p>
+</div>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<span style="font-size: 13px; font-weight: 700; color: #8A4208;">À RETRAVAILLER</span>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #33303F;">Ta courbe en crosse de hockey est bien tracée, mais l'échelle linéaire écrase les siècles avant 1800 : essaie une échelle logarithmique et commente la différence.</p>
+</div>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px;">
+<span style="font-size: 14px; font-weight: 700; color: #5B3FD9; letter-spacing: 0.04em;">LES CORRECTIONS</span>
+<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 40px; line-height: 1.15; letter-spacing: -0.02em;">Un vrai retour, pas juste une note.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #4A4658;">Ton IA lit tes consignes, les objectifs du module, ton texte et tes fichiers. Elle te dit si c'est validé, à revoir ou mal compris, et pourquoi. Tu peux corriger et rendre une nouvelle version.</p>
+</div>
+</div>
+</section>
+
+<!-- Bibliothèque -->
+<section id="bibliotheque" style="max-width: 1200px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 40px;">
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 640px;">
+<span style="font-size: 14px; font-weight: 700; color: #5B3FD9; letter-spacing: 0.04em;">BIBLIOTHÈQUE</span>
+<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 40px; line-height: 1.15; letter-spacing: -0.02em;">Des programmes construits par la communauté.</h2>
+</div>
+<a href="Bibliotheque.dc.html" style="font-weight: 600; font-size: 16px; text-decoration: none;">Parcourir la bibliothèque →</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 24px;">
+<div style="flex: 1 1 360px; min-width: 0; border: 1px solid #E4E1EC; border-radius: 20px; overflow: hidden; display: flex; flex-direction: column;">
+<div style="height: 140px; background: #5B3FD9; padding: 24px; box-sizing: border-box; display: flex; align-items: flex-end;">
+<span style="color: #FFFFFF; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 26px; line-height: 1.15;">Économie — 12 mois</span>
+</div>
+<div style="padding: 22px 24px; display: flex; flex-direction: column; gap: 12px;">
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4658;">Le socle d'une licence d'économie (L1-L2) en 12 modules, avec CORE Econ, un livre par mois et des conférences.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; font-weight: 600; color: #4A4658;">
+<span style="padding: 5px 10px; border-radius: 8px; background: #F1EEFC;">51 semaines</span>
+<span style="padding: 5px 10px; border-radius: 8px; background: #F1EEFC;">12 modules</span>
+<span style="padding: 5px 10px; border-radius: 8px; background: #F1EEFC;">≈ 5 h / semaine</span>
+</div>
+<span style="font-size: 13px; color: #5E5A6E;">par Eric</span>
+</div>
+</div>
+<div style="flex: 1 1 360px; min-width: 0; border: 2px dashed #D6CFF6; border-radius: 20px; padding: 28px; display: flex; flex-direction: column; justify-content: center; gap: 12px; background: #FBFAFF;">
+<h3 style="margin: 0; font-size: 21px;">Et ton cours ?</h3>
+<p style="margin: 0; font-size: 15px; line-height: 1.55; color: #4A4658;">Demande à ton IA de rédiger un programme, importe-le, suis-le. S'il est réussi, rends-le public en un clic.</p>
+<a href="Inscription.dc.html" style="font-weight: 600; font-size: 15px; text-decoration: none;">Commencer →</a>
+</div>
+</div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" style="background: #F7F6FA;">
+<div style="max-width: 800px; margin: 0 auto; padding: 96px 24px; display: flex; flex-direction: column; gap: 32px;">
+<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 40px; line-height: 1.15; letter-spacing: -0.02em; text-align: center;">Questions fréquentes</h2>
+<div style="display: flex; flex-direction: column; gap: 12px;">
+<details style="background: #FFFFFF; border-radius: 16px; padding: 20px 24px;">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-weight: 600; font-size: 17px;">Quelles IA puis-je brancher ?<svg class="chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5E5A6E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary>
+<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: #4A4658;">Claude (sur claude.ai ou Claude Code), ChatGPT, ou toute IA qui accepte un connecteur MCP ou sait appeler une API. L'encart explique la marche à suivre à chacune.</p>
+</details>
+<details style="background: #FFFFFF; border-radius: 16px; padding: 20px 24px;">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-weight: 600; font-size: 17px;">Mon IA peut-elle voir les rendus des autres ?<svg class="chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5E5A6E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary>
+<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: #4A4658;">Non. Ton jeton ne donne accès qu'à tes propres rendus et aux cours que tu suis ou que tu as créés.</p>
+</details>
+<details style="background: #FFFFFF; border-radius: 16px; padding: 20px 24px;">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-weight: 600; font-size: 17px;">Acadmy génère-t-il les cours ?<svg class="chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5E5A6E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary>
+<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: #4A4658;">Non : c'est ton IA qui rédige le programme avec toi, puis l'importe. Acadmy s'occupe du suivi, des rendus et des corrections.</p>
+</details>
+<details style="background: #FFFFFF; border-radius: 16px; padding: 20px 24px;">
+<summary style="display: flex; justify-content: space-between; align-items: center; gap: 16px; font-weight: 600; font-size: 17px;">Puis-je commencer un cours public à une autre date ?<svg class="chevron" aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#5E5A6E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"></path></svg></summary>
+<p style="margin: 12px 0 0; font-size: 15px; line-height: 1.6; color: #4A4658;">Oui. Tu choisis ton lundi de départ, et tout le calendrier se cale dessus.</p>
+</details>
+</div>
+</div>
+</section>
+
+<!-- CTA final -->
+<section style="max-width: 1200px; margin: 0 auto; padding: 96px 24px;">
+<div style="background: #5B3FD9; border-radius: 28px; padding: 64px 40px; display: flex; flex-direction: column; align-items: center; gap: 20px; text-align: center;">
+<h2 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 40px; line-height: 1.15; letter-spacing: -0.02em; color: #FFFFFF;">Ton prochain programme commence lundi.</h2>
+<p style="margin: 0; font-size: 18px; color: #E9E4FB; max-width: 560px; line-height: 1.55;">Crée ton compte, branche ton IA et suis ta première semaine.</p>
+<a href="Inscription.dc.html" style="padding: 16px 28px; border-radius: 12px; font-weight: 700; font-size: 17px; color: #4129B0; background: #FFFFFF; text-decoration: none;">Créer mon compte</a>
+</div>
+</section>
+
+<footer style="border-top: 1px solid #E4E1EC;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; color: #5E5A6E;">
+<span>Acadmy</span>
+<span>Mode d'emploi pour les IA · Code source sur GitHub</span>
+</div>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":4700}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

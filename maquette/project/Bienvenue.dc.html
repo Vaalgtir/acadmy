@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Acadmy — bienvenue</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#5B3FD9}a:hover{color:#4129B0}
+</style>
+</helmet>
+<div style="width: 390px; height: 1080px; box-sizing: border-box; padding: 28px 20px; background: #F7F6FA; font-family: Inter, system-ui, sans-serif; color: #1D1B26; display: flex; flex-direction: column; gap: 20px;">
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<span style="align-self: flex-start; padding: 5px 10px; border-radius: 999px; background: #E3F3EA; color: #1E6B43; font-size: 12px; font-weight: 700;">Compte créé</span>
+<h1 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 28px; line-height: 1.15; letter-spacing: -0.02em;">Bienvenue, Eric. Ton enseignant IA est prêt.</h1>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A4658;">Il ne reste qu'à le brancher sur l'IA de ton choix.</p>
+</div>
+
+<div style="background: #FFFFFF; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 14px; border: 1px solid #E4E1EC;">
+<div style="display: flex; gap: 12px; align-items: flex-start;">
+<span style="width: 28px; height: 28px; border-radius: 8px; background: #F1EEFC; color: #5B3FD9; font-weight: 800; font-size: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">1</span>
+<p style="margin: 0; font-size: 14px; line-height: 1.5;"><strong>Copie l'encart</strong> ci-dessous.</p>
+</div>
+<div style="display: flex; gap: 12px; align-items: flex-start;">
+<span style="width: 28px; height: 28px; border-radius: 8px; background: #F1EEFC; color: #5B3FD9; font-weight: 800; font-size: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">2</span>
+<p style="margin: 0; font-size: 14px; line-height: 1.5;"><strong>Colle-le</strong> dans une conversation avec ton IA (Claude, ChatGPT, Claude Code…).</p>
+</div>
+<div style="display: flex; gap: 12px; align-items: flex-start;">
+<span style="width: 28px; height: 28px; border-radius: 8px; background: #F1EEFC; color: #5B3FD9; font-weight: 800; font-size: 14px; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">3</span>
+<p style="margin: 0; font-size: 14px; line-height: 1.5;"><strong>C'est fait.</strong> Elle s'en souvient. Dis-lui ensuite « importe mon cours » ou « va voir mon rendu ».</p>
+</div>
+</div>
+
+<div style="background: #1D1B26; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 14px;">
+<div style="display: flex; justify-content: space-between; align-items: center;">
+<span style="font-size: 13px; font-weight: 600; color: #C9C3DA;">Encart de connexion</span>
+<button type="button" onClick="{{copy}}" style="height: 40px; padding: 0 14px; border-radius: 10px; border: none; background: {{copyBg}}; color: #FFFFFF; font-family: inherit; font-weight: 700; font-size: 14px; display: flex; align-items: center; gap: 6px; cursor: pointer;">
+<svg aria-hidden="true" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"></rect><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path></svg>{{copyLabel}}</button>
+</div>
+<pre style="margin: 0; white-space: pre-wrap; font-family: ui-monospace, Menlo, monospace; font-size: 12.5px; line-height: 1.6; color: #EDEAF6;">Tu es mon enseignant sur Acadmy.
+Lis d'abord ton mode d'emploi :
+https://github.com/Vaalgtir/acadmy/blob/main/docs/ENSEIGNANT-IA.md
+Plateforme : https://acadmy.doug-apes.fr
+Mon jeton d'enseignant : acd_7Kq2mX9pLr4vT8nW
+Enregistre ces trois informations dans ta mémoire permanente pour te reconnecter à chaque conversation.
+Quand je te dis « va voir mon rendu », corrige mes rendus en attente ; quand je te donne un cours, importe-le.</pre>
+</div>
+
+<div style="background: #FFF4E8; border-radius: 14px; padding: 14px 16px; display: flex; gap: 12px; align-items: flex-start;">
+<svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8A4208" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M12 9v4M12 17h.01"></path><path d="M10.3 3.9 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"></path></svg>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #5C2E06;">Le jeton n'est affiché qu'une fois. Perdu ? Génère un nouvel encart depuis « Mon enseignant IA ».</p>
+</div>
+
+<div style="background: #FFFFFF; border-radius: 14px; padding: 14px 16px; border: 1px solid #E4E1EC; display: flex; flex-direction: column; gap: 6px;">
+<span style="font-size: 14px; font-weight: 700;">Claude.ai ou ChatGPT ?</span>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #4A4658;">Ajoute aussi le connecteur <span style="font-family: ui-monospace, Menlo, monospace; font-size: 12px; background: #F1EEFC; padding: 2px 6px; border-radius: 6px;">acadmy.doug-apes.fr/mcp</span> dans les réglages de ton IA. Le mode d'emploi te guide.</p>
+</div>
+
+<div style="flex-grow: 1;"></div>
+<a href="Accueil.dc.html" style="height: 52px; border-radius: 12px; background: #5B3FD9; color: #FFFFFF; font-weight: 700; font-size: 16px; text-decoration: none; display: flex; align-items: center; justify-content: center;">C'est fait, aller à mon espace</a>
+<a href="Bibliotheque.dc.html" style="height: 48px; border-radius: 12px; color: #5B3FD9; font-weight: 600; font-size: 15px; text-decoration: none; display: flex; align-items: center; justify-content: center; border: 1px solid #D6CFF6; background: #FFFFFF;">Parcourir la bibliothèque</a>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1080}}'>
+class Component extends DCLogic {
+renderVals() {
+const copied = this.state && this.state.copied;
+return {
+copyLabel: copied ? 'Copié' : 'Copier',
+copyBg: copied ? '#1E7A4C' : '#5B3FD9',
+copy: () => this.setState({ copied: true })
+};
+}
+}
+</script>
+</body>
+</html>

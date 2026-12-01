@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Gribouille et identité visuelle</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2F3CC9}a:hover{color:#1E2799}
+</style>
+</helmet>
+<div style="width: 1440px; height: 1040px; box-sizing: border-box; padding: 64px 72px; background: #FFF8EE; font-family: 'DM Sans', system-ui, sans-serif; color: #1E1A2E; display: flex; flex-direction: column; gap: 44px;">
+
+<div style="display: flex; gap: 48px; align-items: center;">
+<div style="width: 220px; height: 220px; border-radius: 32px; background: #FFD23F; border: 3px solid #1E1A2E; box-shadow: 0 6px 0 #1E1A2E; display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
+<dc-import name="Mascotte" pose="coucou" size="190" hint-size="190px,190px"></dc-import>
+</div>
+<div style="display: flex; flex-direction: column; gap: 14px; max-width: 760px;">
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: #1E1A2E; color: #FFF8EE; font-size: 13px; font-weight: 700; letter-spacing: 0.04em;">LA MASCOTTE</span>
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 72px; line-height: 0.95; letter-spacing: -0.03em;">Gribouille</h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.55; color: #3D3852;">Une goutte d'encre qui a pris vie. C'est le visage de ton enseignant IA : il t'accueille, te rappelle ce qui t'attend et signe tes corrections. Tu peux le renommer. Il change d'attitude selon le moment, sans points ni série à tenir.</p>
+</div>
+</div>
+
+<div style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px;">
+<div style="background: #FFFFFF; border: 2.5px solid #1E1A2E; border-radius: 22px; box-shadow: 0 5px 0 #1E1A2E; padding: 18px 14px; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+<div style="height: 150px; display: flex; align-items: center;"><dc-import name="Mascotte" pose="content" size="140" hint-size="140px,140px"></dc-import></div>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px;">Content</span>
+<span style="font-size: 13px; color: #5B5670; text-align: center; line-height: 1.4;">Tableau de bord, tout va bien</span>
+</div>
+<div style="background: #FFE4D4; border: 2.5px solid #1E1A2E; border-radius: 22px; box-shadow: 0 5px 0 #1E1A2E; padding: 18px 14px; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+<div style="height: 150px; display: flex; align-items: center;"><dc-import name="Mascotte" pose="lit" size="140" hint-size="140px,140px"></dc-import></div>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px;">Lit</span>
+<span style="font-size: 13px; color: #5B5670; text-align: center; line-height: 1.4;">Lectures et cours de la semaine</span>
+</div>
+<div style="background: #E3E6FF; border: 2.5px solid #1E1A2E; border-radius: 22px; box-shadow: 0 5px 0 #1E1A2E; padding: 18px 14px; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+<div style="height: 150px; display: flex; align-items: center;"><dc-import name="Mascotte" pose="reflechit" size="140" hint-size="140px,140px"></dc-import></div>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px;">Réfléchit</span>
+<span style="font-size: 13px; color: #5B5670; text-align: center; line-height: 1.4;">Correction en cours, état vide</span>
+</div>
+<div style="background: #DDF5EA; border: 2.5px solid #1E1A2E; border-radius: 22px; box-shadow: 0 5px 0 #1E1A2E; padding: 18px 14px; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+<div style="height: 150px; display: flex; align-items: center;"><dc-import name="Mascotte" pose="bravo" size="140" hint-size="140px,140px"></dc-import></div>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px;">Bravo</span>
+<span style="font-size: 13px; color: #5B5670; text-align: center; line-height: 1.4;">Rendu validé, module terminé</span>
+</div>
+<div style="background: #FFF2C2; border: 2.5px solid #1E1A2E; border-radius: 22px; box-shadow: 0 5px 0 #1E1A2E; padding: 18px 14px; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+<div style="height: 150px; display: flex; align-items: center;"><dc-import name="Mascotte" pose="attention" size="140" hint-size="140px,140px"></dc-import></div>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px;">Attention</span>
+<span style="font-size: 13px; color: #5B5670; text-align: center; line-height: 1.4;">Échéance dans moins de 3 jours</span>
+</div>
+<div style="background: #EDEAF6; border: 2.5px solid #1E1A2E; border-radius: 22px; box-shadow: 0 5px 0 #1E1A2E; padding: 18px 14px; display: flex; flex-direction: column; align-items: center; gap: 10px;">
+<div style="height: 150px; display: flex; align-items: center;"><dc-import name="Mascotte" pose="pause" size="140" hint-size="140px,140px"></dc-import></div>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px;">Pause</span>
+<span style="font-size: 13px; color: #5B5670; text-align: center; line-height: 1.4;">Semaines de pause du programme</span>
+</div>
+</div>
+
+<div style="display: flex; gap: 40px; align-items: stretch;">
+<div style="flex: 1.3; display: flex; flex-direction: column; gap: 14px;">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; color: #5B5670;">PALETTE</span>
+<div style="display: flex; gap: 12px;">
+<div style="flex: 1; display: flex; flex-direction: column; gap: 8px;"><div style="height: 76px; border-radius: 16px; background: #2F3CC9; border: 2.5px solid #1E1A2E;"></div><span style="font-size: 13px; font-weight: 700;">Encre</span><span style="font-size: 12px; color: #5B5670;">#2F3CC9</span></div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 8px;"><div style="height: 76px; border-radius: 16px; background: #FF7A3D; border: 2.5px solid #1E1A2E;"></div><span style="font-size: 13px; font-weight: 700;">Mandarine</span><span style="font-size: 12px; color: #5B5670;">#FF7A3D</span></div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 8px;"><div style="height: 76px; border-radius: 16px; background: #FFD23F; border: 2.5px solid #1E1A2E;"></div><span style="font-size: 13px; font-weight: 700;">Soleil</span><span style="font-size: 12px; color: #5B5670;">#FFD23F</span></div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 8px;"><div style="height: 76px; border-radius: 16px; background: #7ED9B5; border: 2.5px solid #1E1A2E;"></div><span style="font-size: 13px; font-weight: 700;">Menthe</span><span style="font-size: 12px; color: #5B5670;">#7ED9B5</span></div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 8px;"><div style="height: 76px; border-radius: 16px; background: #FFF8EE; border: 2.5px solid #1E1A2E;"></div><span style="font-size: 13px; font-weight: 700;">Papier</span><span style="font-size: 12px; color: #5B5670;">#FFF8EE</span></div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 8px;"><div style="height: 76px; border-radius: 16px; background: #1E1A2E; border: 2.5px solid #1E1A2E;"></div><span style="font-size: 13px; font-weight: 700;">Nuit</span><span style="font-size: 12px; color: #5B5670;">#1E1A2E</span></div>
+</div>
+</div>
+<div style="flex: 1; display: flex; flex-direction: column; gap: 14px;">
+<span style="font-size: 13px; font-weight: 700; letter-spacing: 0.06em; color: #5B5670;">TYPO ET COMPOSANTS</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 34px; line-height: 1; letter-spacing: -0.02em;">Bricolage Grotesque</span>
+<span style="font-size: 16px; color: #3D3852;">DM Sans pour le texte courant, lisible longtemps.</span>
+<div style="display: flex; gap: 12px; align-items: center; margin-top: 6px;">
+<span style="height: 48px; padding: 0 22px; border-radius: 14px; background: #2F3CC9; color: #FFFFFF; border: 2.5px solid #1E1A2E; box-shadow: 0 4px 0 #1E1A2E; font-weight: 700; font-size: 16px; display: flex; align-items: center;">Rendre ce devoir</span>
+<span style="height: 48px; padding: 0 22px; border-radius: 14px; background: #FFFFFF; color: #1E1A2E; border: 2.5px solid #1E1A2E; box-shadow: 0 4px 0 #1E1A2E; font-weight: 700; font-size: 16px; display: flex; align-items: center;">Plus tard</span>
+<span style="padding: 6px 12px; border-radius: 999px; background: #DDF5EA; color: #11674A; border: 2px solid #11674A; font-weight: 700; font-size: 13px;">Validé</span>
+</div>
+</div>
+</div>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1040}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

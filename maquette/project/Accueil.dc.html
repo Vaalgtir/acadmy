@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Acadmy — tableau de bord</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#5B3FD9}a:hover{color:#4129B0}
+</style>
+</helmet>
+<div style="width: 390px; height: 1240px; box-sizing: border-box; background: #F7F6FA; font-family: Inter, system-ui, sans-serif; color: #1D1B26; display: flex; flex-direction: column;">
+<div style="padding: 24px 20px 20px; display: flex; flex-direction: column; gap: 18px; flex-grow: 1;">
+
+<div style="display: flex; justify-content: space-between; align-items: center;">
+<div style="display: flex; flex-direction: column; gap: 2px;">
+<span style="font-size: 13px; color: #5E5A6E;">Mardi 8 décembre</span>
+<h1 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 26px; letter-spacing: -0.02em;">Bonjour Eric</h1>
+</div>
+<span aria-label="Mon profil" role="img" style="width: 44px; height: 44px; border-radius: 999px; background: #E9E4FB; color: #4129B0; font-weight: 700; display: flex; align-items: center; justify-content: center;">E</span>
+</div>
+
+<a href="Semaine.dc.html" style="text-decoration: none; background: #5B3FD9; color: #FFFFFF; border-radius: 18px; padding: 18px; display: flex; flex-direction: column; gap: 10px;">
+<span style="font-size: 12px; font-weight: 700; letter-spacing: 0.04em; color: #E9E4FB;">ÉCONOMIE — 12 MOIS</span>
+<span style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 22px;">Semaine 1 / 51 · M1</span>
+<span style="font-size: 15px; color: #F1EEFC;">Penser en économiste · 7 – 13 déc.</span>
+<div style="display: flex; align-items: center; gap: 10px;">
+<div style="flex-grow: 1; height: 8px; border-radius: 99px; background: rgba(255,255,255,0.25);"><div style="width: {{weekPct}}; height: 8px; border-radius: 99px; background: #FFFFFF;"></div></div>
+<span style="font-size: 13px; font-weight: 600;">{{doneCount}}/5</span>
+</div>
+</a>
+
+<section style="background: #FFFFFF; border-radius: 16px; border: 1px solid #E4E1EC; padding: 16px; display: flex; flex-direction: column; gap: 4px;">
+<h2 style="margin: 0 0 6px; font-size: 13px; font-weight: 700; color: #5E5A6E; letter-spacing: 0.04em;">CETTE SEMAINE</h2>
+<sc-for list="{{tasks}}" as="t" hint-placeholder-count="5">
+<button type="button" onClick="{{t.toggle}}" style="display: flex; gap: 12px; align-items: center; text-align: left; background: none; border: none; padding: 8px 0; font-family: inherit; cursor: pointer; min-height: 48px; color: #1D1B26;">
+<sc-if value="{{t.done}}" hint-placeholder-val="{{false}}">
+<span style="width: 24px; height: 24px; border-radius: 7px; background: #1E7A4C; display: flex; align-items: center; justify-content: center; flex-shrink: 0;"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"></path></svg></span>
+</sc-if>
+<sc-if value="{{t.todo}}" hint-placeholder-val="{{true}}">
+<span style="width: 24px; height: 24px; border-radius: 7px; border: 2px solid #C9C3DA; box-sizing: border-box; flex-shrink: 0;"></span>
+</sc-if>
+<span style="display: flex; flex-direction: column; gap: 2px; flex-grow: 1; min-width: 0;">
+<span style="font-size: 15px; font-weight: 500; text-decoration: {{t.deco}}; color: {{t.color}};">{{t.label}}</span>
+<span style="font-size: 12px; color: #5E5A6E;">{{t.meta}}</span>
+</span>
+</button>
+</sc-for>
+</section>
+
+<a href="Rendu.dc.html" style="text-decoration: none; color: #1D1B26; background: #FFF4E8; border-radius: 16px; padding: 16px; display: flex; flex-direction: column; gap: 6px;">
+<span style="font-size: 12px; font-weight: 700; color: #8A4208; letter-spacing: 0.04em;">À RENDRE · DIMANCHE 20 DÉC. · DANS 12 JOURS</span>
+<span style="font-size: 17px; font-weight: 700;">Fiche M1 + premier notebook</span>
+<span style="font-size: 14px; color: #5C2E06;">Brouillon commencé · 1 pièce jointe</span>
+</a>
+
+<section style="display: flex; flex-direction: column; gap: 10px;">
+<div style="display: flex; justify-content: space-between; align-items: baseline;">
+<h2 style="margin: 0; font-size: 17px; font-weight: 700;">À venir</h2>
+<a href="Calendrier.dc.html" style="font-size: 14px; font-weight: 600; text-decoration: none;">Calendrier</a>
+</div>
+<div style="background: #FFFFFF; border-radius: 14px; border: 1px solid #E4E1EC; padding: 14px; display: flex; gap: 14px; align-items: center;">
+<div style="width: 48px; flex-shrink: 0; text-align: center; display: flex; flex-direction: column;"><span style="font-size: 12px; font-weight: 700; color: #5B3FD9;">DÉC.</span><span style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 22px; font-weight: 800;">10</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+<span style="font-size: 15px; font-weight: 600;">Leçon inaugurale de Marc Fleurbaey</span>
+<span style="font-size: 13px; color: #5E5A6E;">18 h · Collège de France, en direct ou replay</span>
+</div>
+</div>
+<div style="background: #FFFFFF; border-radius: 14px; border: 1px solid #E4E1EC; padding: 14px; display: flex; gap: 14px; align-items: center;">
+<div style="width: 48px; flex-shrink: 0; text-align: center; display: flex; flex-direction: column;"><span style="font-size: 12px; font-weight: 700; color: #8A4208;">DÉC.</span><span style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 22px; font-weight: 800;">20</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+<span style="font-size: 15px; font-weight: 600;">Rendu : fiche M1</span>
+<span style="font-size: 13px; color: #5E5A6E;">Fin du module 1</span>
+</div>
+</div>
+<div style="background: #FFFFFF; border-radius: 14px; border: 1px solid #E4E1EC; padding: 14px; display: flex; gap: 14px; align-items: center;">
+<div style="width: 48px; flex-shrink: 0; text-align: center; display: flex; flex-direction: column;"><span style="font-size: 12px; font-weight: 700; color: #5E5A6E;">DÉC.</span><span style="font-family: 'Plus Jakarta Sans', sans-serif; font-size: 22px; font-weight: 800;">21</span></div>
+<div style="display: flex; flex-direction: column; gap: 2px; min-width: 0;">
+<span style="font-size: 15px; font-weight: 600;">Pause de fin d'année</span>
+<span style="font-size: 13px; color: #5E5A6E;">Reprise le 4 janvier avec M2</span>
+</div>
+</div>
+</section>
+
+<section style="background: #FFFFFF; border-radius: 16px; border: 1px solid #E4E1EC; padding: 16px; display: flex; flex-direction: column; gap: 10px;">
+<div style="display: flex; justify-content: space-between; align-items: baseline;">
+<h2 style="margin: 0; font-size: 15px; font-weight: 700;">Progression du cours</h2>
+<span style="font-size: 14px; font-weight: 700; color: #5B3FD9;">2 %</span>
+</div>
+<div style="height: 8px; border-radius: 99px; background: #EEEBF6;"><div style="width: 2%; height: 8px; border-radius: 99px; background: #5B3FD9;"></div></div>
+<span style="font-size: 13px; color: #5E5A6E;">Module 1 sur 12 · 0 rendu validé sur 15</span>
+</section>
+
+</div>
+
+<nav aria-label="Navigation" style="background: #FFFFFF; border-top: 1px solid #E4E1EC; display: flex; padding: 6px 4px 10px;">
+<a href="Accueil.dc.html" aria-current="page" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0; text-decoration: none; color: #5B3FD9; font-size: 11px; font-weight: 700;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"></path></svg>Accueil</a>
+<a href="Semaine.dc.html" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0; text-decoration: none; color: #5E5A6E; font-size: 11px; font-weight: 600;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"></path><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"></path></svg>Cours</a>
+<a href="Calendrier.dc.html" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0; text-decoration: none; color: #5E5A6E; font-size: 11px; font-weight: 600;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>Calendrier</a>
+<a href="Rendu.dc.html" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0; text-decoration: none; color: #5E5A6E; font-size: 11px; font-weight: 600;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h5"></path></svg>Rendus</a>
+<a href="EnseignantIA.dc.html" style="flex: 1; display: flex; flex-direction: column; align-items: center; gap: 4px; padding: 6px 0; text-decoration: none; color: #5E5A6E; font-size: 11px; font-weight: 600;"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z"></path><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8Z"></path></svg>Mon IA</a>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1240}}'>
+class Component extends DCLogic {
+renderVals() {
+const base = [
+{ id: 'core', label: 'CORE, unité 1', meta: 'Cours · 2 h' },
+{ id: 'fleurbaey', label: 'Leçon de Marc Fleurbaey', meta: 'Événement · jeudi 18 h' },
+{ id: 'tirole', label: 'Tirole, parties I et II', meta: 'Lecture · 1 h 30' },
+{ id: 'pib', label: 'Courbe du PIB depuis 1700', meta: 'Pratique · 1 h · Python' },
+{ id: 'fiche', label: 'Avancer la fiche M1', meta: 'Synthèse · 30 min' }
+];
+const done = (this.state && this.state.done) || { core: true };
+const tasks = base.map((t) => {
+const d = !!done[t.id];
+return Object.assign({}, t, {
+done: d,
+todo: !d,
+deco: d ? 'line-through' : 'none',
+color: d ? '#5E5A6E' : '#1D1B26',
+toggle: () => this.setState({ done: Object.assign({}, done, { [t.id]: !d }) })
+});
+});
+const doneCount = tasks.filter((t) => t.done).length;
+return { tasks: tasks, doneCount: doneCount, weekPct: (doneCount * 20) + '%' };
+}
+}
+</script>
+</body>
+</html>

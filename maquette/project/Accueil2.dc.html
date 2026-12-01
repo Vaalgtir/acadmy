@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Acadmy — tableau de bord</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2F3CC9}a:hover{color:#1E2799}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #FFF8EE; font-family: 'DM Sans', system-ui, sans-serif; color: #1E1A2E; display: flex; flex-wrap: wrap;">
+
+<!-- Barre latérale -->
+<aside style="flex: 0 0 248px; box-sizing: border-box; padding: 28px 20px; border-right: 2.5px solid #1E1A2E; background: #FFF8EE; display: flex; flex-direction: column; gap: 28px;">
+<a href="Home2.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1E1A2E;">
+<span style="width: 40px; height: 40px; border-radius: 12px; background: #2F3CC9; border: 2.5px solid #1E1A2E; box-shadow: 0 3px 0 #1E1A2E; color: #FFF8EE; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px;">a</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.03em;">acadmy</span>
+</a>
+<nav aria-label="Navigation principale" style="display: flex; flex-direction: column; gap: 6px; font-weight: 700; font-size: 16px;">
+<a href="Accueil2.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 14px; background: #FFD23F; border: 2.5px solid #1E1A2E; box-shadow: 0 3px 0 #1E1A2E; color: #1E1A2E; text-decoration: none;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1Z"></path></svg>Tableau de bord</a>
+<a href="Accueil2.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 14px; border: 2.5px solid transparent; color: #3D3852; text-decoration: none;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"></path><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"></path></svg>Mes cours</a>
+<a href="Accueil2.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 14px; border: 2.5px solid transparent; color: #3D3852; text-decoration: none;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"></rect><path d="M16 2v4M8 2v4M3 10h18"></path></svg>Calendrier</a>
+<a href="Retour2.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 14px; border: 2.5px solid transparent; color: #3D3852; text-decoration: none;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><path d="M14 2v6h6M8 13h8M8 17h5"></path></svg>Rendus</a>
+<a href="Accueil2.dc.html" style="display: flex; align-items: center; gap: 12px; padding: 11px 14px; border-radius: 14px; border: 2.5px solid transparent; color: #3D3852; text-decoration: none;"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h4v16H4zM10 4h4v16h-4z"></path><path d="m16.5 4.5 3.5 1-4 15-3.5-1z"></path></svg>Bibliothèque</a>
+</nav>
+<div style="flex-grow: 1;"></div>
+<a href="Accueil2.dc.html" style="text-decoration: none; color: #1E1A2E; background: #E3E6FF; border: 2.5px solid #1E1A2E; border-radius: 20px; box-shadow: 0 4px 0 #1E1A2E; padding: 14px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center;">
+<dc-import name="Mascotte" pose="content" size="84" hint-size="84px,84px"></dc-import>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px;">Gribouille</span>
+<span style="font-size: 13px; color: #11674A; font-weight: 700; display: flex; align-items: center; gap: 6px;"><span style="width: 8px; height: 8px; border-radius: 99px; background: #1F9D6B;"></span>Ton enseignant IA est connecté</span>
+</a>
+</aside>
+
+<!-- Contenu -->
+<main style="flex: 999 1 640px; min-width: 0; box-sizing: border-box; padding: 32px 40px 48px; display: flex; flex-direction: column; gap: 28px;">
+
+<div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px;">
+<div style="display: flex; flex-direction: column; gap: 4px;">
+<span style="font-size: 15px; color: #5B5670; font-weight: 500;">Mardi 8 décembre 2026</span>
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 40px; letter-spacing: -0.03em; line-height: 1;">Salut Eric</h1>
+</div>
+<div style="display: flex; align-items: center; gap: 10px; padding: 8px 8px 8px 16px; border-radius: 999px; background: #FFFFFF; border: 2.5px solid #1E1A2E;">
+<span style="font-size: 14px; font-weight: 700;">Économie — 12 mois</span>
+<span style="width: 34px; height: 34px; border-radius: 99px; background: #FF7A3D; border: 2px solid #1E1A2E; display: flex; align-items: center; justify-content: center; font-weight: 800;">E</span>
+</div>
+</div>
+
+<!-- Hero semaine -->
+<section style="position: relative; overflow: hidden; background: #2F3CC9; color: #FFF8EE; border: 3px solid #1E1A2E; border-radius: 28px; box-shadow: 0 6px 0 #1E1A2E; padding: 32px 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 28px;">
+<svg aria-hidden="true" width="420" height="220" viewBox="0 0 420 220" style="position: absolute; right: -40px; top: -30px; opacity: 0.18;"><path d="M10 120 C 60 40, 120 200, 180 110 S 300 20, 350 120 S 410 190, 420 100" fill="none" stroke="#FFF8EE" stroke-width="10" stroke-linecap="round"></path><circle cx="60" cy="40" r="8" fill="#FFF8EE"></circle><circle cx="300" cy="190" r="12" fill="#FFF8EE"></circle></svg>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 10px; position: relative;">
+<span style="align-self: flex-start; padding: 6px 12px; border-radius: 999px; background: #FFD23F; color: #1E1A2E; border: 2px solid #1E1A2E; font-size: 13px; font-weight: 800; letter-spacing: 0.04em;">M1 · PENSER EN ÉCONOMISTE</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 64px; line-height: 0.95; letter-spacing: -0.04em;">Semaine 1<span style="color: #AEB5FF;"> / 51</span></span>
+<span style="font-size: 17px; color: #E3E6FF;">Du lundi 7 au dimanche 13 décembre · environ 5 h</span>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; align-items: flex-end; gap: 4px; position: relative;">
+<div style="background: #FFF8EE; color: #1E1A2E; border: 2.5px solid #1E1A2E; border-radius: 22px 22px 6px 22px; padding: 16px 18px; font-size: 16px; line-height: 1.5; box-shadow: 0 4px 0 #1E1A2E; flex: 1;">On démarre ! Cette semaine : l'unité 1 de CORE et le début de Tirole. <strong>Jeudi à 18 h</strong>, Marc Fleurbaey ouvre son cours au Collège de France : je l'ai mis dans ton calendrier.</div>
+<div style="flex-shrink: 0; margin-bottom: -18px;"><dc-import name="Mascotte" pose="lit" size="150" hint-size="150px,150px"></dc-import></div>
+</div>
+</section>
+
+<!-- Le voyage -->
+<section style="background: #FFFFFF; border: 2.5px solid #1E1A2E; border-radius: 24px; box-shadow: 0 5px 0 #1E1A2E; padding: 22px 26px 18px; display: flex; flex-direction: column; gap: 14px;">
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px;">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px;">Ton année, en un coup d'œil</h2>
+<span style="font-size: 14px; color: #5B5670;">7 déc. 2026 → 28 nov. 2027</span>
+</div>
+<div style="position: relative; padding-top: 50px;">
+<div style="position: absolute; left: 0.4%; top: -6px; display: flex; flex-direction: column; align-items: center;">
+<dc-import name="Mascotte" pose="content" size="46" hint-size="46px,46px"></dc-import>
+</div>
+<div style="display: flex; gap: 4px; height: 34px;">
+<sc-for list="{{segments}}" as="s" hint-placeholder-count="14">
+<div title="{{s.title}}" style="flex: {{s.w}} 1 0; min-width: 0; border-radius: 9px; background: {{s.bg}}; border: 2px solid #1E1A2E; display: flex; align-items: center; justify-content: center; font-size: 12px; font-weight: 800; color: {{s.fg}}; overflow: hidden;">{{s.label}}</div>
+</sc-for>
+</div>
+</div>
+<div style="display: flex; flex-wrap: wrap; gap: 18px; font-size: 13px; color: #3D3852; font-weight: 500;">
+<span style="display: flex; align-items: center; gap: 6px;"><span style="width: 14px; height: 14px; border-radius: 4px; background: #AEB5FF; border: 2px solid #1E1A2E;"></span>T1 Fondations</span>
+<span style="display: flex; align-items: center; gap: 6px;"><span style="width: 14px; height: 14px; border-radius: 4px; background: #FFB48F; border: 2px solid #1E1A2E;"></span>T2 Macroéconomie</span>
+<span style="display: flex; align-items: center; gap: 6px;"><span style="width: 14px; height: 14px; border-radius: 4px; background: #FFE07A; border: 2px solid #1E1A2E;"></span>T3 Le temps long</span>
+<span style="display: flex; align-items: center; gap: 6px;"><span style="width: 14px; height: 14px; border-radius: 4px; background: #A8E8CF; border: 2px solid #1E1A2E;"></span>T4 Spécialités</span>
+<span style="display: flex; align-items: center; gap: 6px;"><span style="width: 14px; height: 14px; border-radius: 4px; background: #EDEAF6; border: 2px solid #1E1A2E;"></span>Pause</span>
+</div>
+</section>
+
+<div style="display: flex; flex-wrap: wrap; gap: 24px; align-items: flex-start;">
+
+<!-- Cette semaine -->
+<section style="flex: 2 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 14px;">
+<div style="display: flex; justify-content: space-between; align-items: baseline;">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px;">Cette semaine</h2>
+<span style="font-size: 15px; font-weight: 700; color: #2F3CC9;">{{doneCount}} sur 4 fait</span>
+</div>
+<div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px;">
+<sc-for list="{{tasks}}" as="t" hint-placeholder-count="4">
+<button type="button" onClick="{{t.toggle}}" aria-pressed="{{t.pressed}}" style="text-align: left; font-family: inherit; color: #1E1A2E; cursor: pointer; background: {{t.bg}}; border: 2.5px solid #1E1A2E; border-radius: 22px; box-shadow: 0 5px 0 #1E1A2E; padding: 18px; display: flex; flex-direction: column; gap: 12px; min-height: 196px; transition: background-color 160ms ease;">
+<div style="display: flex; justify-content: space-between; align-items: flex-start; width: 100%;">
+<span style="width: 56px; height: 56px; border-radius: 16px; background: #FFFFFF; border: 2.5px solid #1E1A2E; display: flex; align-items: center; justify-content: center;">
+<svg aria-hidden="true" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#1E1A2E" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="{{t.icon}}"></path></svg>
+</span>
+<span style="width: 34px; height: 34px; border-radius: 11px; border: 2.5px solid #1E1A2E; background: {{t.checkBg}}; display: flex; align-items: center; justify-content: center;">
+<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="{{t.checkFg}}" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12 5 5 9-10"></path></svg>
+</span>
+</div>
+<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.05em; color: #3D3852;">{{t.kind}}</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 20px; line-height: 1.15; text-decoration: {{t.deco}};">{{t.label}}</span>
+<span style="font-size: 14px; color: #3D3852; line-height: 1.45;">{{t.meta}}</span>
+</button>
+</sc-for>
+</div>
+</section>
+
+<!-- Colonne droite -->
+<div style="flex: 1 1 300px; min-width: 0; display: flex; flex-direction: column; gap: 20px;">
+
+<a href="Retour2.dc.html" style="text-decoration: none; color: #1E1A2E; background: #FF7A3D; border: 2.5px solid #1E1A2E; border-radius: 24px; box-shadow: 0 5px 0 #1E1A2E; padding: 20px; display: flex; flex-direction: column; gap: 12px;">
+<span style="font-size: 13px; font-weight: 800; letter-spacing: 0.05em;">À RENDRE</span>
+<div style="display: flex; align-items: center; gap: 16px;">
+<div style="width: 96px; height: 96px; border-radius: 999px; background: #FFF8EE; border: 2.5px solid #1E1A2E; display: flex; flex-direction: column; align-items: center; justify-content: center; flex-shrink: 0; transform: rotate(-6deg);">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 38px; line-height: 0.9;">12</span>
+<span style="font-size: 12px; font-weight: 800;">JOURS</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 4px; min-width: 0;">
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 21px; line-height: 1.1;">Fiche M1 + premier notebook</span>
+<span style="font-size: 14px; font-weight: 500;">Dimanche 20 décembre</span>
+</div>
+</div>
+<div style="background: #FFF8EE; border: 2px solid #1E1A2E; border-radius: 12px; padding: 10px 12px; display: flex; justify-content: space-between; align-items: center; font-size: 14px; font-weight: 700;">
+<span>Brouillon · 1 pièce jointe</span><span>Continuer →</span>
+</div>
+</a>
+
+<div style="position: relative; background: #FFD23F; border: 2.5px solid #1E1A2E; border-radius: 24px; box-shadow: 0 5px 0 #1E1A2E; display: flex; overflow: hidden;">
+<div style="flex: 0 0 92px; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 16px 0; border-right: 2.5px dashed #1E1A2E;">
+<span style="font-size: 13px; font-weight: 800;">JEU.</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 40px; line-height: 1;">10</span>
+<span style="font-size: 13px; font-weight: 800;">DÉC.</span>
+</div>
+<div style="padding: 16px 18px; display: flex; flex-direction: column; gap: 6px; min-width: 0;">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: 0.05em;">ÉVÉNEMENT · 18 H</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 19px; line-height: 1.15;">Leçon inaugurale de Marc Fleurbaey</span>
+<span style="font-size: 14px;">Collège de France, en direct ou en replay</span>
+</div>
+</div>
+
+<div style="background: #FFFFFF; border: 2.5px solid #1E1A2E; border-radius: 24px; box-shadow: 0 5px 0 #1E1A2E; padding: 18px; display: flex; gap: 16px; align-items: center;">
+<div style="width: 70px; height: 96px; flex-shrink: 0; border-radius: 6px 12px 12px 6px; background: #11674A; border: 2.5px solid #1E1A2E; box-shadow: 3px 3px 0 #1E1A2E; display: flex; flex-direction: column; justify-content: space-between; padding: 8px 6px 8px 10px; box-sizing: border-box; color: #FFF8EE;">
+<span style="font-size: 8px; font-weight: 800; letter-spacing: 0.06em;">TIROLE</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-size: 10px; font-weight: 800; line-height: 1.05;">Économie du bien commun</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; min-width: 0;">
+<span style="font-size: 12px; font-weight: 800; letter-spacing: 0.05em; color: #5B5670;">LE LIVRE DU MOIS</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 18px; line-height: 1.15;">Économie du bien commun</span>
+<span style="font-size: 14px; color: #3D3852;">Parties I et II cette semaine</span>
+</div>
+</div>
+
+</div>
+</div>
+
+</main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":1060}}'>
+class Component extends DCLogic {
+renderVals() {
+const base = [
+{ id: 'core', kind: 'COURS · 2 H', label: 'CORE Econ, unité 1', meta: 'La révolution capitaliste, avec prise de notes', color: '#E3E6FF', icon: 'M2 4h20v12H2zM8 20h8M12 16v4M10 8l4 2-4 2z' },
+{ id: 'tirole', kind: 'LECTURE · 1 H 30', label: 'Tirole, parties I et II', meta: 'Le métier d’économiste, environ 50 pages', color: '#FFE4D4', icon: 'M2 5c3-1.5 7-1.5 10 1 3-2.5 7-2.5 10-1v14c-3-1.5-7-1.5-10 1-3-2.5-7-2.5-10-1zM12 6v14' },
+{ id: 'pib', kind: 'PRATIQUE · 1 H', label: 'La courbe du PIB depuis 1700', meta: 'Python + Maddison Project', color: '#DDF5EA', icon: 'M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16' },
+{ id: 'fiche', kind: 'SYNTHÈSE · 30 MIN', label: 'Avancer la fiche M1', meta: 'Et noter tes questions ouvertes', color: '#FFF2C2', icon: 'M12 20h9M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z' }
+];
+const done = (this.state && this.state.done) || { core: true };
+const tasks = base.map((t) => {
+const d = !!done[t.id];
+return Object.assign({}, t, {
+bg: d ? '#FFFFFF' : t.color,
+pressed: d ? 'true' : 'false',
+checkBg: d ? '#1F9D6B' : '#FFFFFF',
+checkFg: d ? '#FFFFFF' : '#D8D3E6',
+deco: d ? 'line-through' : 'none',
+toggle: () => this.setState({ done: Object.assign({}, done, { [t.id]: !d }) })
+});
+});
+const T1 = '#AEB5FF', T2 = '#FFB48F', T3 = '#FFE07A', T4 = '#A8E8CF', P = '#EDEAF6';
+const seg = [
+['M1', 2, T1, 'M1 · Penser en économiste'], ['', 2, P, 'Pause de fin d’année'], ['M2', 4, T1, 'M2 · Micro I'], ['M3', 4, T1, 'M3 · Micro II'],
+['M4', 4, T2, 'M4 · Croissance'], ['M5', 4, T2, 'M5 · Monnaie'], ['M6', 5, T2, 'M6 · Crises'],
+['M7', 4, T3, 'M7 · Pensée économique'], ['M8', 5, T3, 'M8 · Histoire économique'], ['', 2, P, 'Pause de mi-août'],
+['M9', 4, T4, 'M9 · Commerce international'], ['M10', 4, T4, 'M10 · Chaînes d’approvisionnement'], ['M11', 4, T4, 'M11 · Inégalités'], ['M12', 3, T4, 'M12 · Économétrie et essai']
+];
+const segments = seg.map((s, i) => ({ label: s[0], w: String(s[1]), bg: i === 0 ? '#2F3CC9' : s[2], fg: i === 0 ? '#FFFFFF' : '#1E1A2E', title: s[3] }));
+return { tasks: tasks, doneCount: tasks.filter((t) => t.pressed === 'true').length, segments: segments };
+}
+}
+</script>
+</body>
+</html>
