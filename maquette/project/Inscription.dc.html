@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Acadmy — inscription</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#5B3FD9}a:hover{color:#4129B0}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; box-sizing: border-box; padding: 32px 24px; background: #FFFFFF; font-family: Inter, system-ui, sans-serif; color: #1D1B26; display: flex; flex-direction: column; gap: 28px;">
+<a href="Main.dc.html" aria-label="Retour à l'accueil" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1D1B26;">
+<span style="width: 36px; height: 36px; border-radius: 10px; background: #5B3FD9; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 20px;">A</span>
+<span style="font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 22px;">Acadmy</span>
+</a>
+<div style="display: flex; flex-direction: column; gap: 8px;">
+<h1 style="margin: 0; font-family: 'Plus Jakarta Sans', sans-serif; font-size: 30px; line-height: 1.15; letter-spacing: -0.02em;">Crée ton compte</h1>
+<p style="margin: 0; font-size: 15px; line-height: 1.5; color: #4A4658;">Ton enseignant IA sera créé en même temps, avec son jeton de connexion.</p>
+</div>
+<form style="display: flex; flex-direction: column; gap: 18px;">
+<div style="display: flex; flex-direction: column; gap: 6px;">
+<label for="pseudo" style="font-size: 14px; font-weight: 600;">Pseudo</label>
+<input id="pseudo" type="text" value="Eric" style="height: 48px; border-radius: 10px; border: 1px solid #C9C3DA; padding: 0 14px; font-size: 16px; font-family: inherit; color: #1D1B26;">
+<span style="font-size: 12px; color: #5E5A6E;">Affiché comme auteur si tu publies un cours.</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px;">
+<label for="email" style="font-size: 14px; font-weight: 600;">Adresse e-mail</label>
+<input id="email" type="email" placeholder="toi@exemple.fr" style="height: 48px; border-radius: 10px; border: 1px solid #C9C3DA; padding: 0 14px; font-size: 16px; font-family: inherit;">
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px;">
+<label for="mdp" style="font-size: 14px; font-weight: 600;">Mot de passe</label>
+<input id="mdp" type="password" value="motdepasse" style="height: 48px; border-radius: 10px; border: 2px solid #5B3FD9; padding: 0 13px; font-size: 16px; font-family: inherit;">
+<span style="font-size: 12px; color: #5E5A6E;">12 caractères minimum.</span>
+</div>
+<a href="Bienvenue.dc.html" style="height: 52px; border-radius: 12px; background: #5B3FD9; color: #FFFFFF; font-weight: 700; font-size: 16px; text-decoration: none; display: flex; align-items: center; justify-content: center; margin-top: 6px;">Créer mon compte</a>
+</form>
+<p style="margin: 0; font-size: 14px; color: #4A4658; text-align: center;">Déjà un compte ? <a href="Accueil.dc.html" style="font-weight: 600;">Se connecter</a></p>
+<div style="flex-grow: 1;"></div>
+<div style="background: #F6F4FD; border-radius: 14px; padding: 16px; display: flex; gap: 12px; align-items: flex-start;">
+<svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#5B3FD9" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="flex-shrink: 0;"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9Z"></path></svg>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #33303F;">Ton IA n'aura accès qu'à tes cours et à tes rendus, jamais à ceux des autres.</p>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>

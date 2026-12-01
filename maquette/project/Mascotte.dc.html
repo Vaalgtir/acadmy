@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Gribouille, la mascotte</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<style>
+body{margin:0}
+</style>
+</helmet>
+<svg width="{{size}}" height="{{size}}" viewBox="0 0 160 160" role="img" aria-label="{{label}}" style="display: block; overflow: visible;">
+<g>
+<animateTransform attributeName="transform" type="translate" values="{{bobVals}}" dur="3.2s" repeatCount="indefinite" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1"></animateTransform>
+<g>
+<animateTransform attributeName="transform" type="translate" values="{{jumpVals}}" dur="0.55s" repeatCount="3" calcMode="spline" keyTimes="0;0.5;1" keySplines="0.23 1 0.32 1;0.45 0 0.55 1"></animateTransform>
+
+<g display="{{d.bravo}}">
+<rect x="22" y="30" width="8" height="8" rx="2" fill="{{c.a}}" stroke="#1E1A2E" stroke-width="2" transform="rotate(20 26 34)"></rect>
+<rect x="128" y="24" width="8" height="8" rx="2" fill="{{c.b}}" stroke="#1E1A2E" stroke-width="2" transform="rotate(-15 132 28)"></rect>
+<circle cx="140" cy="56" r="4.5" fill="{{c.c}}" stroke="#1E1A2E" stroke-width="2"></circle>
+<circle cx="16" cy="62" r="4" fill="{{c.d}}" stroke="#1E1A2E" stroke-width="2"></circle>
+<path d="M112 10 l3 7 7 3 -7 3 -3 7 -3 -7 -7 -3 7 -3z" fill="{{c.a}}" stroke="#1E1A2E" stroke-width="2" stroke-linejoin="round"></path>
+</g>
+
+<g display="{{d.reflechit}}">
+<circle cx="122" cy="44" r="4" fill="#FFFFFF" stroke="#1E1A2E" stroke-width="2"></circle>
+<circle cx="132" cy="30" r="6" fill="#FFFFFF" stroke="#1E1A2E" stroke-width="2"></circle>
+<circle cx="146" cy="12" r="12" fill="#FFFFFF" stroke="#1E1A2E" stroke-width="2.5"></circle>
+<text x="146" y="18" text-anchor="middle" font-family="Bricolage Grotesque, sans-serif" font-weight="800" font-size="17" fill="#2F3CC9">?</text>
+</g>
+
+<g display="{{d.pause}}" font-family="Bricolage Grotesque, sans-serif" font-weight="800" fill="#2F3CC9">
+<text x="112" y="40" font-size="14">z
+<animate attributeName="opacity" values="{{zVals}}" dur="2.4s" repeatCount="indefinite"></animate></text>
+<text x="124" y="26" font-size="19">Z
+<animate attributeName="opacity" values="{{zVals}}" dur="2.4s" begin="0.6s" repeatCount="indefinite"></animate></text>
+</g>
+
+<ellipse cx="66" cy="146" rx="11" ry="5" fill="#1E1A2E"></ellipse>
+<ellipse cx="94" cy="146" rx="11" ry="5" fill="#1E1A2E"></ellipse>
+
+<path d="M84 16 C 78 36, 36 66, 36 100 C 36 126, 56 144, 80 144 C 104 144, 124 126, 124 100 C 124 70, 96 46, 84 16 Z" fill="#2F3CC9" stroke="#1E1A2E" stroke-width="3.5" stroke-linejoin="round"></path>
+<path d="M84 16 Q 90 6 101 9" fill="none" stroke="#1E1A2E" stroke-width="3.5" stroke-linecap="round"></path>
+<ellipse cx="54" cy="96" rx="6" ry="12" fill="#FFFFFF" opacity="0.28" transform="rotate(18 54 96)"></ellipse>
+
+<g display="{{d.yeuxOuverts}}">
+<ellipse cx="66" cy="98" rx="10" ry="11" fill="#FFFFFF" stroke="#1E1A2E" stroke-width="2.5">
+<animate attributeName="ry" values="11;11;1;11" keyTimes="0;0.93;0.965;1" dur="4.6s" repeatCount="indefinite"></animate>
+</ellipse>
+<ellipse cx="94" cy="98" rx="10" ry="11" fill="#FFFFFF" stroke="#1E1A2E" stroke-width="2.5">
+<animate attributeName="ry" values="11;11;1;11" keyTimes="0;0.93;0.965;1" dur="4.6s" repeatCount="indefinite"></animate>
+</ellipse>
+<ellipse cx="{{p.x1}}" cy="{{p.y}}" rx="5.5" ry="5.5" fill="#1E1A2E">
+<animate attributeName="ry" values="5.5;5.5;0.6;5.5" keyTimes="0;0.93;0.965;1" dur="4.6s" repeatCount="indefinite"></animate>
+</ellipse>
+<ellipse cx="{{p.x2}}" cy="{{p.y}}" rx="5.5" ry="5.5" fill="#1E1A2E">
+<animate attributeName="ry" values="5.5;5.5;0.6;5.5" keyTimes="0;0.93;0.965;1" dur="4.6s" repeatCount="indefinite"></animate>
+</ellipse>
+<circle cx="{{p.s1}}" cy="{{p.sy}}" r="1.8" fill="#FFFFFF"></circle>
+<circle cx="{{p.s2}}" cy="{{p.sy}}" r="1.8" fill="#FFFFFF"></circle>
+</g>
+<g display="{{d.yeuxJoie}}" fill="none" stroke="#1E1A2E" stroke-width="3.5" stroke-linecap="round">
+<path d="M57 101 Q66 89 75 101"></path>
+<path d="M85 101 Q94 89 103 101"></path>
+</g>
+<g display="{{d.yeuxDodo}}" fill="none" stroke="#1E1A2E" stroke-width="3.5" stroke-linecap="round">
+<path d="M57 98 Q66 106 75 98"></path>
+<path d="M85 98 Q94 106 103 98"></path>
+</g>
+
+<ellipse cx="52" cy="115" rx="7" ry="4.5" fill="#FF9EB5"></ellipse>
+<ellipse cx="108" cy="115" rx="7" ry="4.5" fill="#FF9EB5"></ellipse>
+
+<path display="{{d.sourire}}" d="M71 115 Q80 124 89 115" fill="none" stroke="#1E1A2E" stroke-width="3.5" stroke-linecap="round"></path>
+<path display="{{d.bouche}}" d="M71 114 Q80 130 89 114 Z" fill="#1E1A2E" stroke="#1E1A2E" stroke-width="2" stroke-linejoin="round"></path>
+
+<g display="{{d.brasRepos}}" fill="none" stroke="#1E1A2E" stroke-width="5" stroke-linecap="round">
+<path d="M38 110 Q27 116 25 127"></path>
+<path display="{{d.brasDroitRepos}}" d="M122 110 Q133 116 135 127"></path>
+</g>
+
+<g display="{{d.coucou}}">
+<g>
+<animateTransform attributeName="transform" type="rotate" values="{{waveVals}}" dur="1.4s" begin="0.3s" repeatCount="2" calcMode="spline" keyTimes="0;0.25;0.5;0.75;1" keySplines="0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1;0.45 0 0.55 1"></animateTransform>
+<path d="M121 106 Q135 94 138 76" fill="none" stroke="#1E1A2E" stroke-width="5" stroke-linecap="round"></path>
+<circle cx="138.5" cy="72" r="5.5" fill="#2F3CC9" stroke="#1E1A2E" stroke-width="2.5"></circle>
+</g>
+</g>
+
+<g display="{{d.bravo}}" fill="none" stroke="#1E1A2E" stroke-width="5" stroke-linecap="round">
+<path d="M40 104 Q27 90 24 72"></path>
+<path d="M120 104 Q133 90 136 72"></path>
+</g>
+
+<g display="{{d.lit}}">
+<g fill="none" stroke="#1E1A2E" stroke-width="3" stroke-linecap="round">
+<circle cx="66" cy="99" r="14"></circle>
+<circle cx="94" cy="99" r="14"></circle>
+<path d="M80 98 L80 98"></path>
+</g>
+<path d="M48 116 L80 123 L112 116 L112 143 L80 150 L48 143 Z" fill="{{c.livre}}" stroke="#1E1A2E" stroke-width="3" stroke-linejoin="round"></path>
+<path d="M53 116 L80 122 L80 145 L53 139 Z" fill="#FFF8EE" stroke="#1E1A2E" stroke-width="2.5" stroke-linejoin="round"></path>
+<path d="M80 122 L107 116 L107 139 L80 145 Z" fill="#FFF8EE" stroke="#1E1A2E" stroke-width="2.5" stroke-linejoin="round"></path>
+<path d="M58 125 L74 128 M58 131 L74 134 M86 128 L102 125 M86 134 L102 131" stroke="#C9C3DA" stroke-width="2" stroke-linecap="round"></path>
+<path d="M38 108 Q42 118 50 122 M122 108 Q118 118 110 122" fill="none" stroke="#1E1A2E" stroke-width="5" stroke-linecap="round"></path>
+</g>
+
+<g display="{{d.reflechit}}">
+<path d="M122 110 Q120 126 100 128" fill="none" stroke="#1E1A2E" stroke-width="5" stroke-linecap="round"></path>
+<circle cx="98" cy="127" r="5.5" fill="#2F3CC9" stroke="#1E1A2E" stroke-width="2.5"></circle>
+</g>
+
+<g display="{{d.attention}}">
+<ellipse cx="44" cy="70" rx="4.5" ry="7" fill="{{c.goutte}}" stroke="#1E1A2E" stroke-width="2"></ellipse>
+<g>
+<animateTransform attributeName="transform" type="rotate" values="{{shakeVals}}" dur="0.5s" repeatCount="indefinite"></animateTransform>
+<path d="M128 92 L124 86 M146 92 L150 86" stroke="#1E1A2E" stroke-width="3.5" stroke-linecap="round"></path>
+<circle cx="137" cy="108" r="15" fill="{{c.reveil}}" stroke="#1E1A2E" stroke-width="3"></circle>
+<path d="M137 99 L137 108 L143 112" fill="none" stroke="#1E1A2E" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"></path>
+</g>
+<path d="M122 112 Q126 112 124 110" fill="none" stroke="#1E1A2E" stroke-width="5" stroke-linecap="round"></path>
+</g>
+
+</g>
+</g>
+</svg>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"pose":{"editor":"enum","options":["content","coucou","lit","reflechit","bravo","attention","pause"],"default":"content"},"size":{"editor":"int","default":160,"min":24,"max":480},"anime":{"editor":"boolean","default":true},"sobre":{"editor":"boolean","default":false},"$preview":{"width":240,"height":240}}'>
+class Component extends DCLogic {
+renderVals() {
+const pose = this.props.pose || 'content';
+const size = this.props.size || 160;
+let reduce = false;
+try { reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches; } catch (e) {}
+const anim = this.props.anime !== false && !reduce;
+const on = (b) => (b ? 'inline' : 'none');
+const joie = pose === 'bravo';
+const dodo = pose === 'pause';
+const p = { x1: 68, x2: 96, y: 100, s1: 70, s2: 98, sy: 97 };
+if (pose === 'lit') { p.x1 = 66; p.x2 = 94; p.y = 104; p.s1 = 68; p.s2 = 96; p.sy = 101; }
+if (pose === 'reflechit') { p.x1 = 63; p.x2 = 91; p.y = 94; p.s1 = 65; p.s2 = 93; p.sy = 91; }
+if (pose === 'attention') { p.x1 = 70; p.x2 = 98; p.y = 98; p.s1 = 72; p.s2 = 100; p.sy = 95; }
+const labels = { content: 'Gribouille sourit', coucou: 'Gribouille fait coucou', lit: 'Gribouille lit un livre', reflechit: 'Gribouille réfléchit', bravo: 'Gribouille fait la fête', attention: 'Gribouille montre un réveil', pause: 'Gribouille dort' };
+const c = this.props.sobre ? { a: '#E8603C', b: '#C3C8F4', c: '#2F3CC9', d: '#FFFFFF', livre: '#E8603C', goutte: '#C3C8F4', reveil: '#E8603C' } : { a: '#FFD23F', b: '#7ED9B5', c: '#FF7A3D', d: '#FF9EB5', livre: '#FF7A3D', goutte: '#9AD8F0', reveil: '#FFD23F' };
+return {
+c: c,
+size: size,
+label: labels[pose] || labels.content,
+p: p,
+d: {
+yeuxOuverts: on(!joie && !dodo),
+yeuxJoie: on(joie),
+yeuxDodo: on(dodo),
+sourire: on(pose !== 'bravo' && pose !== 'attention'),
+bouche: on(pose === 'bravo' || pose === 'attention'),
+brasRepos: on(pose === 'content' || pose === 'coucou' || pose === 'pause' || pose === 'reflechit' || pose === 'attention'),
+brasDroitRepos: on(pose === 'content' || pose === 'pause'),
+coucou: on(pose === 'coucou'),
+bravo: on(joie),
+lit: on(pose === 'lit'),
+reflechit: on(pose === 'reflechit'),
+attention: on(pose === 'attention'),
+pause: on(dodo)
+},
+bobVals: anim ? '0 0;0 -3;0 0' : '0 0;0 0;0 0',
+jumpVals: anim && joie ? '0 0;0 -10;0 0' : '0 0;0 0;0 0',
+waveVals: anim ? '0 121 106;-22 121 106;0 121 106;-22 121 106;0 121 106' : '0 121 106;0 121 106;0 121 106;0 121 106;0 121 106',
+shakeVals: anim ? '-6 137 108;6 137 108;-6 137 108' : '0 137 108;0 137 108;0 137 108',
+zVals: anim ? '0;1;0' : '1;1;1'
+};
+}
+}
+</script>
+</body>
+</html>

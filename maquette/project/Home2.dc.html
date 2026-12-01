@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Acadmy — apprends à ton rythme, corrigé par ton enseignant IA</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&amp;family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#2F3CC9}a:hover{color:#1E2799}
+summary{cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+</style>
+</helmet>
+<div style="min-height: 100vh; background: #FFF8EE; font-family: 'DM Sans', system-ui, sans-serif; color: #1E1A2E;">
+
+<header style="border-bottom: 2.5px solid #1E1A2E;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 32px;">
+<a href="Home2.dc.html" style="display: flex; align-items: center; gap: 10px; text-decoration: none; color: #1E1A2E;">
+<span style="width: 40px; height: 40px; border-radius: 12px; background: #2F3CC9; border: 2.5px solid #1E1A2E; box-shadow: 0 3px 0 #1E1A2E; color: #FFF8EE; display: flex; align-items: center; justify-content: center; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px;">a</span>
+<span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 26px; letter-spacing: -0.03em;">acadmy</span>
+</a>
+<nav aria-label="Navigation principale" style="display: flex; flex-wrap: wrap; gap: 8px 26px; flex: 1 1 auto; font-size: 16px; font-weight: 700;">
+<a href="#comment" style="color: #1E1A2E; text-decoration: none;">Comment ça marche</a>
+<a href="#gribouille" style="color: #1E1A2E; text-decoration: none;">Gribouille</a>
+<a href="#bibliotheque" style="color: #1E1A2E; text-decoration: none;">Bibliothèque</a>
+<a href="#faq" style="color: #1E1A2E; text-decoration: none;">FAQ</a>
+</nav>
+<div style="display: flex; gap: 12px;">
+<a href="Accueil2.dc.html" style="height: 46px; padding: 0 18px; border-radius: 14px; background: #FFFFFF; color: #1E1A2E; border: 2.5px solid #1E1A2E; box-shadow: 0 3px 0 #1E1A2E; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center;">Se connecter</a>
+<a href="Accueil2.dc.html" style="height: 46px; padding: 0 18px; border-radius: 14px; background: #2F3CC9; color: #FFFFFF; border: 2.5px solid #1E1A2E; box-shadow: 0 3px 0 #1E1A2E; font-weight: 700; font-size: 15px; text-decoration: none; display: flex; align-items: center;">Créer mon compte</a>
+</div>
+</div>
+</header>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 72px 24px 80px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px;">
+<div style="flex: 1 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 24px;">
+<h1 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 76px; line-height: 0.95; letter-spacing: -0.04em;">Apprends à ton rythme.<br><span style="position: relative; display: inline-block; color: #2F3CC9;">Corrigé par ton IA.<svg aria-hidden="true" viewBox="0 0 400 24" preserveAspectRatio="none" style="position: absolute; left: 0; bottom: -14px; width: 100%; height: 18px;"><path d="M4 16 C 80 4, 160 22, 240 10 S 360 8, 396 14" fill="none" stroke="#FF7A3D" stroke-width="7" stroke-linecap="round"></path></svg></span></h1>
+<p style="margin: 0; font-size: 20px; line-height: 1.55; color: #3D3852; max-width: 560px;">Acadmy suit ton programme semaine après semaine : quoi lire, où aller, quoi rendre. Branche l'IA de ton choix : elle importe tes cours et corrige tes devoirs, avec de vrais retours.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 14px;">
+<a href="Accueil2.dc.html" style="height: 58px; padding: 0 28px; border-radius: 16px; background: #FF7A3D; color: #1E1A2E; border: 3px solid #1E1A2E; box-shadow: 0 5px 0 #1E1A2E; font-weight: 800; font-size: 18px; text-decoration: none; display: flex; align-items: center;">Créer mon compte</a>
+<a href="#bibliotheque" style="height: 58px; padding: 0 28px; border-radius: 16px; background: #FFFFFF; color: #1E1A2E; border: 3px solid #1E1A2E; box-shadow: 0 5px 0 #1E1A2E; font-weight: 700; font-size: 18px; text-decoration: none; display: flex; align-items: center;">Voir les cours</a>
+</div>
+</div>
+<div style="flex: 1 1 380px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 0;">
+<div style="background: #FFFFFF; border: 3px solid #1E1A2E; border-radius: 26px 26px 26px 8px; box-shadow: 0 5px 0 #1E1A2E; padding: 18px 22px; font-size: 18px; line-height: 1.45; max-width: 340px; align-self: flex-end;">Salut, moi c'est <strong>Gribouille</strong>. Je t'aide à tenir ton programme, et je corrige tes rendus.</div>
+<div style="width: 340px; height: 340px; border-radius: 999px; background: #FFD23F; border: 3px solid #1E1A2E; display: flex; align-items: center; justify-content: center; margin-top: 18px;">
+<dc-import name="Mascotte" pose="coucou" size="280" hint-size="280px,280px"></dc-import>
+</div>
+</div>
+</section>
+
+<section id="comment" style="background: #2F3CC9; border-top: 3px solid #1E1A2E; border-bottom: 3px solid #1E1A2E;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 44px;">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 52px; letter-spacing: -0.03em; line-height: 1; color: #FFF8EE;">Trois étapes, et c'est parti.</h2>
+<div style="display: flex; flex-wrap: wrap; gap: 24px;">
+<div style="flex: 1 1 300px; min-width: 0; background: #FFF8EE; border: 3px solid #1E1A2E; border-radius: 26px; box-shadow: 0 6px 0 #1E1A2E; padding: 24px; display: flex; flex-direction: column; gap: 12px;">
+<div style="display: flex; justify-content: space-between; align-items: flex-start;"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 56px; line-height: 0.9; color: #FF7A3D;">1</span><dc-import name="Mascotte" pose="content" size="100" hint-size="100px,100px"></dc-import></div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px;">Crée ton compte</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3D3852;">Gribouille, ton enseignant IA, naît en même temps, avec sa clé de connexion.</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: #FFF8EE; border: 3px solid #1E1A2E; border-radius: 26px; box-shadow: 0 6px 0 #1E1A2E; padding: 24px; display: flex; flex-direction: column; gap: 12px;">
+<div style="display: flex; justify-content: space-between; align-items: flex-start;"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 56px; line-height: 0.9; color: #FF7A3D;">2</span><dc-import name="Mascotte" pose="reflechit" size="100" hint-size="100px,100px"></dc-import></div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px;">Colle l'encart dans ton IA</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3D3852;">Un seul bloc à copier dans Claude, ChatGPT ou Claude Code. Ton IA lit son mode d'emploi et s'en souvient.</p>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; background: #FFF8EE; border: 3px solid #1E1A2E; border-radius: 26px; box-shadow: 0 6px 0 #1E1A2E; padding: 24px; display: flex; flex-direction: column; gap: 12px;">
+<div style="display: flex; justify-content: space-between; align-items: flex-start;"><span style="font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 56px; line-height: 0.9; color: #FF7A3D;">3</span><dc-import name="Mascotte" pose="bravo" size="100" hint-size="100px,100px"></dc-import></div>
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 24px;">Apprends et rends</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3D3852;">Importe ton cours ou prends-en un dans la bibliothèque. Rends tes devoirs, dis « va voir mon rendu ».</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="gribouille" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px;">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 52px; letter-spacing: -0.03em; line-height: 1; max-width: 760px;">Tout ce qu'il faut pour tenir un an.</h2>
+<div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px;">
+<div style="background: #E3E6FF; border: 3px solid #1E1A2E; border-radius: 24px; box-shadow: 0 5px 0 #1E1A2E; padding: 24px; display: flex; flex-direction: column; gap: 10px;">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px;">Semaine par semaine</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #2A2640;">Où tu en es, le module en cours, les lectures et exercices à cocher.</p>
+</div>
+<div style="background: #FFE4D4; border: 3px solid #1E1A2E; border-radius: 24px; box-shadow: 0 5px 0 #1E1A2E; padding: 24px; display: flex; flex-direction: column; gap: 10px;">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px;">Un calendrier qui pense pour toi</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #2A2640;">Échéances, conférences et jalons, avec les dates encore incertaines signalées.</p>
+</div>
+<div style="background: #FFF2C2; border: 3px solid #1E1A2E; border-radius: 24px; box-shadow: 0 5px 0 #1E1A2E; padding: 24px; display: flex; flex-direction: column; gap: 10px;">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px;">Des rendus complets</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #2A2640;">Ta fiche en Markdown, tes notebooks, PDF et images, tes liens GitHub.</p>
+</div>
+<div style="background: #DDF5EA; border: 3px solid #1E1A2E; border-radius: 24px; box-shadow: 0 5px 0 #1E1A2E; padding: 24px; display: flex; flex-direction: column; gap: 10px;">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px;">De vraies corrections</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #2A2640;">Une note, un verdict, ce qui est juste et ce qu'il faut retravailler.</p>
+</div>
+<div style="background: #FFFFFF; border: 3px solid #1E1A2E; border-radius: 24px; box-shadow: 0 5px 0 #1E1A2E; padding: 24px; display: flex; flex-direction: column; gap: 10px;">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px;">L'IA de ton choix</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #2A2640;">Claude, ChatGPT ou ton propre script. Ta clé n'ouvre que tes données.</p>
+</div>
+<div style="background: #FFD23F; border: 3px solid #1E1A2E; border-radius: 24px; box-shadow: 0 5px 0 #1E1A2E; padding: 24px; display: flex; flex-direction: column; gap: 10px;">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 22px;">Une bibliothèque partagée</h3>
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #2A2640;">Un cours réussi ? Rends-le public : les autres le suivent avec leur propre IA.</p>
+</div>
+</div>
+</section>
+
+<section style="background: #1E1A2E; color: #FFF8EE;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px;">
+<div style="flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 18px;">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 52px; letter-spacing: -0.03em; line-height: 1;">Un encart à copier. C'est tout.</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #D8D3E6;">Ton IA y trouve son mode d'emploi, l'adresse d'Acadmy et ta clé. Elle les garde en mémoire : ensuite, « va voir mon rendu » suffit.</p>
+</div>
+<div style="flex: 1 1 520px; min-width: 0; background: #FFF8EE; color: #1E1A2E; border: 3px solid #FFF8EE; border-radius: 24px; box-shadow: 0 6px 0 #FF7A3D; padding: 22px; display: flex; flex-direction: column; gap: 14px;">
+<div style="display: flex; justify-content: space-between; align-items: center;">
+<span style="font-weight: 800; font-size: 14px; letter-spacing: 0.04em;">TON ENCART</span>
+<span style="height: 38px; padding: 0 14px; border-radius: 12px; background: #2F3CC9; color: #FFFFFF; border: 2.5px solid #1E1A2E; box-shadow: 0 3px 0 #1E1A2E; font-weight: 700; font-size: 14px; display: flex; align-items: center;">Copier</span>
+</div>
+<pre style="margin: 0; white-space: pre-wrap; font-family: ui-monospace, Menlo, monospace; font-size: 14px; line-height: 1.65;">Tu es mon enseignant sur Acadmy.
+Lis ton mode d'emploi :
+github.com/Vaalgtir/acadmy/docs/ENSEIGNANT-IA.md
+Plateforme : https://acadmy.doug-apes.fr
+Ma clé : acd_••••••••••••
+Garde ces informations en mémoire.</pre>
+</div>
+</div>
+</section>
+
+<section id="bibliotheque" style="max-width: 1200px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; align-items: center; gap: 40px;">
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 16px;">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 52px; letter-spacing: -0.03em; line-height: 1;">La bibliothèque</h2>
+<p style="margin: 0; font-size: 18px; line-height: 1.6; color: #3D3852;">Des programmes construits par la communauté. Choisis ton lundi de départ, tout le calendrier se cale dessus.</p>
+</div>
+<article style="flex: 1 1 460px; min-width: 0; background: #FFFFFF; border: 3px solid #1E1A2E; border-radius: 26px; box-shadow: 0 6px 0 #1E1A2E; overflow: hidden; display: flex; flex-direction: column;">
+<div style="background: #FF7A3D; border-bottom: 3px solid #1E1A2E; padding: 22px 24px; display: flex; justify-content: space-between; align-items: center; gap: 16px;">
+<h3 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 32px; line-height: 1;">Économie — 12 mois</h3>
+<dc-import name="Mascotte" pose="lit" size="96" hint-size="96px,96px"></dc-import>
+</div>
+<div style="padding: 20px 24px; display: flex; flex-direction: column; gap: 12px;">
+<p style="margin: 0; font-size: 16px; line-height: 1.55; color: #3D3852;">Le socle d'une licence d'économie en 12 modules, avec CORE Econ, un livre par mois et des conférences.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 13px; font-weight: 800;">
+<span style="padding: 6px 10px; border-radius: 10px; background: #E3E6FF; border: 2px solid #1E1A2E;">51 semaines</span>
+<span style="padding: 6px 10px; border-radius: 10px; background: #FFF2C2; border: 2px solid #1E1A2E;">12 modules</span>
+<span style="padding: 6px 10px; border-radius: 10px; background: #DDF5EA; border: 2px solid #1E1A2E;">≈ 5 h / semaine</span>
+</div>
+</div>
+</article>
+</section>
+
+<section id="faq" style="max-width: 820px; margin: 0 auto; padding: 0 24px 88px; display: flex; flex-direction: column; gap: 14px;">
+<h2 style="margin: 0 0 10px; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 44px; letter-spacing: -0.03em;">Questions fréquentes</h2>
+<details style="background: #FFFFFF; border: 2.5px solid #1E1A2E; border-radius: 18px; box-shadow: 0 4px 0 #1E1A2E; padding: 18px 22px;">
+<summary style="font-weight: 800; font-size: 18px;">Quelles IA puis-je brancher ?</summary>
+<p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #3D3852;">Claude (claude.ai ou Claude Code), ChatGPT, ou toute IA qui accepte un connecteur MCP ou appelle une API.</p>
+</details>
+<details style="background: #FFFFFF; border: 2.5px solid #1E1A2E; border-radius: 18px; box-shadow: 0 4px 0 #1E1A2E; padding: 18px 22px;">
+<summary style="font-weight: 800; font-size: 18px;">Mon IA voit-elle les rendus des autres ?</summary>
+<p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #3D3852;">Non. Ta clé n'ouvre que tes rendus et les cours que tu suis ou que tu as créés.</p>
+</details>
+<details style="background: #FFFFFF; border: 2.5px solid #1E1A2E; border-radius: 18px; box-shadow: 0 4px 0 #1E1A2E; padding: 18px 22px;">
+<summary style="font-weight: 800; font-size: 18px;">Acadmy génère-t-il les cours ?</summary>
+<p style="margin: 10px 0 0; font-size: 16px; line-height: 1.6; color: #3D3852;">Non : ton IA rédige le programme avec toi puis l'importe. Acadmy s'occupe du suivi, des rendus et des corrections.</p>
+</details>
+</section>
+
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 24px 88px;">
+<div style="background: #FFD23F; border: 3px solid #1E1A2E; border-radius: 32px; box-shadow: 0 7px 0 #1E1A2E; padding: 48px; display: flex; flex-wrap: wrap; align-items: center; gap: 32px;">
+<dc-import name="Mascotte" pose="bravo" size="170" hint-size="170px,170px"></dc-import>
+<div style="flex: 1 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 16px; align-items: flex-start;">
+<h2 style="margin: 0; font-family: 'Bricolage Grotesque', sans-serif; font-weight: 800; font-size: 48px; letter-spacing: -0.03em; line-height: 1;">Ton prochain programme commence lundi.</h2>
+<a href="Accueil2.dc.html" style="height: 58px; padding: 0 28px; border-radius: 16px; background: #2F3CC9; color: #FFFFFF; border: 3px solid #1E1A2E; box-shadow: 0 5px 0 #1E1A2E; font-weight: 800; font-size: 18px; text-decoration: none; display: flex; align-items: center;">Créer mon compte</a>
+</div>
+</div>
+</section>
+
+<footer style="border-top: 2.5px solid #1E1A2E;">
+<div style="max-width: 1200px; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px; font-weight: 500; color: #3D3852;">
+<span>acadmy</span>
+<span>Mode d'emploi pour les IA · Code source sur GitHub</span>
+</div>
+</footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":3500}}'>
+class Component extends DCLogic {
+renderVals() {
+return {};
+}
+}
+</script>
+</body>
+</html>
