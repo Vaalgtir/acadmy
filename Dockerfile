@@ -36,7 +36,7 @@ ENV NODE_ENV=production \
     UPLOAD_DIR=/data/uploads \
     GUIDE_PATH=/app/docs/ENSEIGNANT-IA.md \
     PATH=/app/apps/api/node_modules/.bin:/app/node_modules/.bin:$PATH
-RUN npm ci --omit=dev --no-audit --no-fund -w @acadmy/api && npm cache clean --force \
+RUN npm ci --omit=dev --omit=optional --omit=peer --no-audit --no-fund -w @acadmy/api && npm cache clean --force \
   && mkdir -p /data/uploads && chown node:node /data/uploads
 COPY apps/api/prisma apps/api/prisma
 COPY apps/api/prisma.config.ts apps/api/
