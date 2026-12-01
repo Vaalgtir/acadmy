@@ -1,0 +1,13 @@
+# Surcharge locale : construit les images au lieu de les télécharger.
+#   docker compose -f deploy/docker-compose.yml -f deploy/docker-compose.build.yml --env-file <env> up --build
+services:
+  api:
+    build:
+      context: ..
+      target: api
+    pull_policy: build
+  web:
+    build:
+      context: ..
+      target: web
+    pull_policy: build
