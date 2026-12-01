@@ -1,5 +1,6 @@
 # Production (Coolify) : base, API et front Caddy. Aucun port publié : Traefik joint « web » par le réseau Docker.
-# Chemins relatifs depuis le dossier de base /deploy de Coolify (voir deploy/README.md).
+# Les images sont construites par la CI (GitHub Actions) et publiées sur GHCR : le serveur ne fait que les télécharger.
+# Test local avec build : voir deploy/docker-compose.build.yml.
 name: acadmy
 
 services:
@@ -20,9 +21,8 @@ services:
       retries: 20
 
   api:
-    build:
-      context: ..
-      target: api
+    image: ghcr.io/vaalgtir/acadmy-api:${IMAGE_TAG:-latest}
+    pull_policy: always
     restart: unless-stopped
     depends_on:
       db:
@@ -46,9 +46,8 @@ services:
       retries: 10
 
   web:
-    build:
-      context: ..
-      target: web
+    image: ghcr.io/vaalgtir/acadmy-web:${IMAGE_TAG:-latest}
+    pull_policy: always
     restart: unless-stopped
     depends_on:
       api:
