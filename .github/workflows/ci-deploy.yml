@@ -9,6 +9,11 @@ on:
 permissions:
   contents: read
 
+# Plusieurs push d'affilée : seule la dernière exécution d'une même branche continue, les précédentes sont annulées.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   verifier:
     name: Vérifications
@@ -33,7 +38,8 @@ jobs:
     environment:
       name: production
       url: https://${{ vars.APP_DOMAIN }}
-    # Un seul déploiement à la fois ; un push récent n'annule pas un déploiement en cours.
+    # Un seul déploiement à la fois. Un push récent annule le suivi GitHub de l'ancien, mais un build
+    # déjà lancé côté Coolify va à son terme ; Coolify met le suivant en file d'attente.
     concurrency:
       group: production
       cancel-in-progress: false
