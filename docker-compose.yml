@@ -1,0 +1,98 @@
+# Acadmy en local, tout-en-un, en rechargement à chaud : base, API et front.
+#
+#   docker compose up            → http://localhost:8080
+#
+# Au premier lancement, l'API crée le compte de démonstration (demo@acadmy.local / acadmy-demo)
+# et importe les cours du dossier courses/. Les sources sont montées : une modification
+# s'applique sans rebuild. Rebuild (docker compose up --build) seulement après un changement
+# de dépendances. Les données sont conservées entre deux lancements (volumes nommés).
+name: acadmy
+
+services:
+  db:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: acadmy
+      POSTGRES_PASSWORD: acadmy
+      POSTGRES_DB: acadmy
+    ports:
+      # Exposé uniquement sur la machine (outils de base de données, migrations Prisma).
+      - "127.0.0.1:5434:5432"
+    volumes:
+      - acadmy_db:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U acadmy -d acadmy"]
+      interval: 3s
+      retries: 20
+
+  # Génère une seule fois le secret d'authentification, conservé dans un volume.
+  secret:
+    image: alpine:3.20
+    command: ["sh", "-c", "[ -s /secrets/auth ] || head -c 32 /dev/urandom | base64 > /secrets/auth; chmod 444 /secrets/auth"]
+    volumes:
+      - acadmy_secrets:/secrets
+
+  api:
+    build:
+      context: .
+      target: dev
+    image: acadmy-local-dev
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+      secret:
+        condition: service_completed_successfully
+    working_dir: /app/apps/api
+    environment:
+      NODE_ENV: development
+      DATABASE_URL: postgresql://acadmy:acadmy@db:5432/acadmy
+      BETTER_AUTH_URL: http://localhost:8080
+      WEB_ORIGIN: http://localhost:8080,http://127.0.0.1:8080
+      HOST: 0.0.0.0
+      PORT: 3100
+      UPLOAD_DIR: /data/uploads
+      GUIDE_PATH: /app/docs/ENSEIGNANT-IA.md
+      DEMO_EMAIL: demo@acadmy.local
+      DEMO_PASSWORD: acadmy-demo
+      IMPORT_COURSES_DIR: /app/courses
+      ADMIN_EMAILS: demo@acadmy.local
+      # Date du jour forcée pour se projeter, ex. : ACADMY_TODAY=2026-12-08 docker compose up
+      ACADMY_TODAY: ${ACADMY_TODAY:-}
+    volumes:
+      - acadmy_secrets:/secrets:ro
+      - acadmy_uploads:/data/uploads
+      - ./apps/api/src:/app/apps/api/src
+      - ./apps/api/prisma:/app/apps/api/prisma
+      - ./packages/core/src:/app/packages/core/src
+      - ./courses:/app/courses:ro
+      - ./docs:/app/docs:ro
+    command: ["sh", "-c", "export BETTER_AUTH_SECRET=\"$$(cat /secrets/auth)\" && prisma generate && prisma migrate deploy && exec tsx watch src/server.ts"]
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3100/api/health').then(r=>process.exit(r.ok?0:1),()=>process.exit(1))"]
+      interval: 5s
+      start_period: 60s
+      retries: 20
+
+  web:
+    image: acadmy-local-dev
+    restart: unless-stopped
+    depends_on:
+      api:
+        condition: service_healthy
+    working_dir: /app/apps/web
+    environment:
+      API_PROXY_TARGET: http://api:3100
+    volumes:
+      - ./apps/web/src:/app/apps/web/src
+      - ./apps/web/public:/app/apps/web/public
+      - ./packages/core/src:/app/packages/core/src
+    command: ["vite", "--host", "0.0.0.0"]
+    ports:
+      - "127.0.0.1:8080:5173"
+
+volumes:
+  acadmy_db:
+  acadmy_secrets:
+  acadmy_uploads:
