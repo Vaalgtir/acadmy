@@ -20,7 +20,7 @@ Puis ouvrir http://localhost:8088. C'est tout : base de données, API et front d
 | Dossier | Contenu |
 |---|---|
 | `packages/core` | Types partagés, format de cours (zod), calcul des semaines et des dates. Tests vitest. |
-| `apps/api` | Fastify 5, Prisma 7 (PostgreSQL 17), Better Auth. API de l'application, API REST et serveur MCP de l'enseignant IA. |
+| `apps/api` | Fastify 5, Prisma 6 (PostgreSQL 17), Better Auth. API de l'application, API REST et serveur MCP de l'enseignant IA. |
 | `apps/web` | React 19, Vite, React Router, TanStack Query. Desktop d'abord, compagnon mobile. |
 | `courses/` | Cours importés au démarrage pour le compte de démonstration. |
 | `docs/` | `ENSEIGNANT-IA.md` (mode d'emploi lu par les IA, pointé par l'encart) et `format-cours.md`. |
