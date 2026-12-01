@@ -62,13 +62,13 @@ modules:
       - Distinguer économie positive (ce qui est) et normative (ce qui devrait être).
       - Situer la « révolution capitaliste » et la courbe « en crosse de hockey » du revenu par habitant.
     activites:
-      - { semaine: 1, type: COURS, titre: "CORE, unité 1 — La révolution capitaliste", detail: "Lire l'unité avec prise de notes et répondre aux questions intégrées.", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 1, type: COURS, titre: "CORE, unité 1 — La révolution capitaliste", detail: "Lire l'unité avec prise de notes et répondre aux questions intégrées.", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/01.html", duree: 120 }
       - { semaine: 1, type: LECTURE, titre: "Tirole, Économie du bien commun — partie I", detail: "Le métier d'économiste.", duree: 90 }
       - { semaine: 1, type: PRATIQUE, titre: "Installer l'environnement Python et créer le dépôt Git", detail: "pandas, matplotlib, statsmodels et un client pour l'API FRED. Un dépôt Git pour les notebooks de l'année.", duree: 60 }
       - { semaine: 1, type: SYNTHESE, titre: "Ouvrir la fiche M1", detail: "Noter les définitions clés et les premières questions ouvertes.", duree: 30 }
-      - { semaine: 2, type: COURS, titre: "CORE, unité 1 — exercices et questions de fin d'unité", lien: "https://www.core-econ.org/", duree: 90 }
+      - { semaine: 2, type: COURS, titre: "CORE, unité 1 — exercices et questions de fin d'unité", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/01.html", duree: 90 }
       - { semaine: 2, type: LECTURE, titre: "Tirole, Économie du bien commun — partie II", detail: "La place de l'économiste dans la société.", duree: 90 }
-      - { semaine: 2, type: PRATIQUE, titre: "Reproduire la courbe du PIB par habitant depuis 1700", detail: "Avec les données du Maddison Project (base historique de PIB de l'université de Groningue).", lien: "https://www.rug.nl/ggdc/historicaldevelopment/maddison/", duree: 60 }
+      - { semaine: 2, type: PRATIQUE, titre: "Reproduire la courbe du PIB par habitant depuis 1700", detail: "Avec les données du Maddison Project (base historique de PIB de l'université de Groningue).", lien: "https://www.rug.nl/ggdc/historicaldevelopment/maddison/releases/maddison-project-database-2023", duree: 60 }
       - { semaine: 2, type: SYNTHESE, titre: "Rédiger la fiche M1", duree: 60 }
     rendus:
       - cle: fiche-m1
@@ -99,15 +99,15 @@ modules:
       - Construire l'offre, la demande et l'équilibre de marché.
       - Mesurer l'élasticité et les surplus du consommateur et du producteur.
     activites:
-      - { semaine: 5, type: COURS, titre: "CORE, unité 3 — Rareté, travail et choix", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 5, type: COURS, titre: "CORE, unité 3 — Rareté, travail et choix", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/03.html", duree: 120 }
       - { semaine: 5, type: LECTURE, titre: "Harford, L'économiste démasqué — premiers chapitres", duree: 90 }
-      - { semaine: 5, type: PRATIQUE, titre: "Récupérer les prix des carburants sur data.gouv.fr", detail: "Télécharger le flux des prix station par station et le charger dans pandas.", lien: "https://www.data.gouv.fr/", duree: 60 }
+      - { semaine: 5, type: PRATIQUE, titre: "Récupérer les prix des carburants sur data.gouv.fr", detail: "Télécharger le flux des prix station par station et le charger dans pandas.", lien: "https://www.data.gouv.fr/datasets/prix-des-carburants-en-france-flux-instantane-v2-amelioree/", duree: 60 }
       - { semaine: 5, type: SYNTHESE, titre: "Fiche M2 : coût d'opportunité et raisonnement à la marge", duree: 30 }
-      - { semaine: 6, type: COURS, titre: "CORE, unité 7 — L'entreprise et ses clients", detail: "En complément : vidéos de Marginal Revolution University sur l'élasticité.", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 6, type: COURS, titre: "CORE, unité 7 — L'entreprise et ses clients", detail: "En complément : vidéos de Marginal Revolution University sur l'élasticité.", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/07.html", duree: 120 }
       - { semaine: 6, type: LECTURE, titre: "Harford, L'économiste démasqué — suite", duree: 90 }
       - { semaine: 6, type: PRATIQUE, titre: "Écarts de prix et concurrence locale", detail: "Relier les écarts de prix au nombre de stations dans un rayon de 5 km.", duree: 60 }
       - { semaine: 6, type: SYNTHESE, titre: "Fiche M2 : élasticité", duree: 30 }
-      - { semaine: 7, type: COURS, titre: "CORE, unité 8 — Offre et demande sur des marchés concurrentiels", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 7, type: COURS, titre: "CORE, unité 8 — Offre et demande sur des marchés concurrentiels", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/08.html", duree: 120 }
       - { semaine: 7, type: LECTURE, titre: "Harford, L'économiste démasqué — suite", duree: 90 }
       - { semaine: 7, type: PRATIQUE, titre: "Graphique d'offre et de demande annoté avec un choc", detail: "Taxe, pénurie ou subvention, au choix.", duree: 60 }
       - { semaine: 7, type: SYNTHESE, titre: "Fiche M2 : équilibre et surplus", duree: 30 }
@@ -139,15 +139,15 @@ modules:
       - Externalités, biens publics, asymétries d'information.
       - Apports de l'économie comportementale.
     activites:
-      - { semaine: 9, type: COURS, titre: "CORE, unité 4 — Interactions sociales", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 9, type: COURS, titre: "CORE, unité 4 — Interactions sociales", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/04.html", duree: 120 }
       - { semaine: 9, type: LECTURE, titre: "Thaler, Misbehaving — premiers chapitres", duree: 90 }
       - { semaine: 9, type: PRATIQUE, titre: "Coder les stratégies du dilemme du prisonnier", detail: "Donnant-donnant, toujours trahir, aléatoire…", duree: 60 }
       - { semaine: 9, type: SYNTHESE, titre: "Fiche M3 : théorie des jeux", duree: 30 }
-      - { semaine: 10, type: COURS, titre: "CORE, unité 9 — Le marché du travail", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 10, type: COURS, titre: "CORE, unité 9 — Le marché du travail", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/09.html", duree: 120 }
       - { semaine: 10, type: LECTURE, titre: "Thaler, Misbehaving — suite", duree: 90 }
       - { semaine: 10, type: PRATIQUE, titre: "Lancer le tournoi répété et observer les stratégies qui survivent", duree: 60 }
       - { semaine: 10, type: SYNTHESE, titre: "Fiche M3 : salaire d'efficience", duree: 30 }
-      - { semaine: 11, type: COURS, titre: "CORE, unité 12 — Marchés, efficience et politiques publiques", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 11, type: COURS, titre: "CORE, unité 12 — Marchés, efficience et politiques publiques", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/12.html", duree: 120 }
       - { semaine: 11, type: LECTURE, titre: "Thaler, Misbehaving — suite", duree: 90 }
       - { semaine: 11, type: SYNTHESE, titre: "Fiche M3 : défaillances de marché", duree: 30 }
       - { semaine: 12, type: LECTURE, titre: "Finir Misbehaving", duree: 90 }
@@ -183,13 +183,13 @@ modules:
       - "Le modèle de Solow : la croissance de long terme vient du progrès technique."
       - La destruction créatrice, d'après Joseph Schumpeter.
     activites:
-      - { semaine: 13, type: COURS, titre: "CORE, unité 2 — Technologie, population et croissance", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 13, type: COURS, titre: "CORE, unité 2 — Technologie, population et croissance", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/02.html", duree: 120 }
       - { semaine: 13, type: LECTURE, titre: "Aghion, Antonin et Bunel, Le pouvoir de la destruction créatrice — début", duree: 90 }
       - { semaine: 13, type: SYNTHESE, titre: "Fiche M4 : PIB et productivité", duree: 30 }
-      - { semaine: 14, type: COURS, titre: "Replay du cours 2026 de Philippe Aghion au Collège de France", detail: "« Les nouvelles idées sont-elles plus difficiles à trouver ? »", lien: "https://www.college-de-france.fr/", duree: 120 }
+      - { semaine: 14, type: COURS, titre: "Replay du cours 2026 de Philippe Aghion au Collège de France", detail: "« Les nouvelles idées sont-elles plus difficiles à trouver ? »", lien: "https://www.college-de-france.fr/fr/chaire/philippe-aghion-economie-des-institutions-de-innovation-et-de-la-croissance-chaire-statutaire/events", duree: 120 }
       - { semaine: 14, type: LECTURE, titre: "Le pouvoir de la destruction créatrice — suite", duree: 90 }
       - { semaine: 14, type: PRATIQUE, titre: "Coder le modèle de Solow", detail: "Faire varier le taux d'épargne et le progrès technique.", duree: 60 }
-      - { semaine: 15, type: COURS, titre: "CORE, unité 16 — Progrès technique, emploi et niveau de vie à long terme", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 15, type: COURS, titre: "CORE, unité 16 — Progrès technique, emploi et niveau de vie à long terme", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/16.html", duree: 120 }
       - { semaine: 15, type: LECTURE, titre: "Le pouvoir de la destruction créatrice — suite", duree: 90 }
       - { semaine: 15, type: PRATIQUE, titre: "Comparer Solow à la France et à la Corée du Sud depuis 1950", duree: 60 }
       - { semaine: 16, type: LECTURE, titre: "Finir Le pouvoir de la destruction créatrice", duree: 90 }
@@ -216,13 +216,13 @@ modules:
       - Le rôle d'une banque centrale et des taux directeurs.
       - La courbe de Phillips, son instabilité et le rôle des anticipations.
     activites:
-      - { semaine: 17, type: COURS, titre: "CORE, unité 10 — Banques, monnaie et marché du crédit", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 17, type: COURS, titre: "CORE, unité 10 — Banques, monnaie et marché du crédit", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/10.html", duree: 120 }
       - { semaine: 17, type: LECTURE, titre: "King, La fin de l'alchimie — début", duree: 90 }
       - { semaine: 17, type: SYNTHESE, titre: "Fiche M5 : création monétaire", duree: 30 }
-      - { semaine: 18, type: COURS, titre: "Banque de France, « ABC de l'économie » : monnaie et politique monétaire", lien: "https://abc-economie.banque-france.fr/", duree: 120 }
+      - { semaine: 18, type: COURS, titre: "Banque de France, « ABC de l'économie » : monnaie et politique monétaire", lien: "https://www.banque-france.fr/fr/publications-et-statistiques/publications/quest-ce-que-la-politique-monetaire", duree: 120 }
       - { semaine: 18, type: LECTURE, titre: "La fin de l'alchimie — suite", duree: 90 }
       - { semaine: 18, type: PRATIQUE, titre: "Récupérer inflation et chômage de la zone euro (Eurostat, BCE)", duree: 60 }
-      - { semaine: 19, type: COURS, titre: "CORE, unité 15 — Inflation, chômage et politique monétaire", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 19, type: COURS, titre: "CORE, unité 15 — Inflation, chômage et politique monétaire", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/15.html", duree: 120 }
       - { semaine: 19, type: LECTURE, titre: "La fin de l'alchimie — suite", duree: 90 }
       - { semaine: 19, type: PRATIQUE, titre: "Tracer la courbe de Phillips de la zone euro, décennie par décennie", duree: 60 }
       - { semaine: 20, type: LECTURE, titre: "Finir La fin de l'alchimie", duree: 90 }
@@ -249,16 +249,16 @@ modules:
       - Politique budgétaire et dette publique.
       - "Mécanique d'une crise financière : levier, panique bancaire, prêteur en dernier ressort ; 1929 et 2008."
     activites:
-      - { semaine: 21, type: COURS, titre: "CORE, unité 13 — Fluctuations économiques et chômage", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 21, type: COURS, titre: "CORE, unité 13 — Fluctuations économiques et chômage", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/13.html", duree: 120 }
       - { semaine: 21, type: LECTURE, titre: "Kindleberger et Aliber, Histoire mondiale de la spéculation financière — début", duree: 90 }
       - { semaine: 21, type: SYNTHESE, titre: "Fiche M6 : cycle et demande agrégée", duree: 30 }
-      - { semaine: 22, type: COURS, titre: "CORE, unité 14 — Chômage et politique budgétaire", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 22, type: COURS, titre: "CORE, unité 14 — Chômage et politique budgétaire", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/14.html", duree: 120 }
       - { semaine: 22, type: LECTURE, titre: "Histoire mondiale de la spéculation financière — suite", duree: 90 }
       - { semaine: 22, type: PRATIQUE, titre: "Récupérer croissance du PIB et chômage sur l'Insee", duree: 60 }
-      - { semaine: 23, type: COURS, titre: "CORE, unité 17 — La Grande Dépression, l'âge d'or et la crise financière mondiale", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 23, type: COURS, titre: "CORE, unité 17 — La Grande Dépression, l'âge d'or et la crise financière mondiale", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/17.html", duree: 120 }
       - { semaine: 23, type: LECTURE, titre: "Histoire mondiale de la spéculation financière — suite", duree: 90 }
       - { semaine: 23, type: PRATIQUE, titre: "Estimer la loi d'Okun avec une régression statsmodels", duree: 60 }
-      - { semaine: 24, type: COURS, titre: "Replay du cours 2026 d'Esther Duflo au Collège de France", detail: "Séances sur la croissance et l'équation budgétaire.", lien: "https://www.college-de-france.fr/", duree: 120 }
+      - { semaine: 24, type: COURS, titre: "Replay du cours 2026 d'Esther Duflo au Collège de France", detail: "Séances sur la croissance et l'équation budgétaire.", lien: "https://www.college-de-france.fr/fr/agenda/cours/solidarite-et-politiques-publiques-face-aux-defis-contemporains-exemple-de-la-france", duree: 120 }
       - { semaine: 24, type: LECTURE, titre: "Histoire mondiale de la spéculation financière — suite", duree: 90 }
       - { semaine: 25, type: PRATIQUE, titre: "Examen blanc : questions de fin d'unité CORE", duree: 90 }
       - { semaine: 25, type: SYNTHESE, titre: "Rédiger la fiche M6 et le point d'étape T2", duree: 60 }
@@ -293,10 +293,10 @@ modules:
       - Suivre la conversation des grands auteurs.
       - Comprendre que chaque théorie répond aux problèmes de son temps.
     activites:
-      - { semaine: 26, type: COURS, titre: "Quesnay et Smith : la division du travail et la « main invisible »", detail: "Texte original : Smith, *Richesse des nations*, livre I, chapitres 1 à 3 (Gallica, Les Classiques des sciences sociales).", lien: "https://gallica.bnf.fr/", duree: 120 }
+      - { semaine: 26, type: COURS, titre: "Quesnay et Smith : la division du travail et la « main invisible »", detail: "Texte original : Smith, *Richesse des nations*, livre I, chapitres 1 à 3 (Wikisource).", lien: "https://fr.wikisource.org/wiki/Recherches_sur_la_nature_et_les_causes_de_la_richesse_des_nations/Livre_1/1", duree: 120 }
       - { semaine: 26, type: LECTURE, titre: "Heilbroner, Les grands économistes — Smith", duree: 90 }
       - { semaine: 26, type: SYNTHESE, titre: "Commencer la frise chronologique des auteurs", duree: 30 }
-      - { semaine: 27, type: COURS, titre: "Ricardo, Malthus et Marx : rente, population, exploitation", detail: "Texte original : Marx, *Le Capital*, livre I, chapitre 1.", lien: "http://classiques.uqac.ca/", duree: 120 }
+      - { semaine: 27, type: COURS, titre: "Ricardo, Malthus et Marx : rente, population, exploitation", detail: "Texte original : Marx, *Le Capital*, livre I, chapitre 1.", lien: "https://www.marxists.org/francais/marx/works/1867/Capital-I/kmcapI-I-1.htm", duree: 120 }
       - { semaine: 27, type: LECTURE, titre: "Les grands économistes — Ricardo, Malthus, Marx", duree: 90 }
       - { semaine: 27, type: PRATIQUE, titre: "Coder le piège malthusien", detail: "La population absorbe tout gain de productivité.", duree: 60 }
       - { semaine: 28, type: COURS, titre: "Walras et Marshall, puis Keynes contre Hayek", detail: "Texte original : Keynes, « Perspectives économiques pour nos petits-enfants » (1930).", duree: 120 }
@@ -327,7 +327,7 @@ modules:
       - Étalon-or, Grande Dépression, Trente Glorieuses.
       - La mondialisation depuis 1980.
     activites:
-      - { semaine: 30, type: COURS, titre: "Révolution industrielle et grande divergence", detail: "Relire l'unité 17 de CORE sous l'angle historique.", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 30, type: COURS, titre: "Révolution industrielle et grande divergence", detail: "Relire l'unité 17 de CORE sous l'angle historique.", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/17.html", duree: 120 }
       - { semaine: 30, type: LECTURE, titre: "Polanyi, La Grande Transformation — partie I", detail: "Livre exigeant : 5 semaines prévues.", duree: 90 }
       - { semaine: 31, type: COURS, titre: "L'étalon-or et la Grande Dépression", duree: 120 }
       - { semaine: 31, type: LECTURE, titre: "La Grande Transformation — suite", duree: 90 }
@@ -369,12 +369,12 @@ modules:
       - Nouvelle théorie du commerce (rendements d'échelle).
       - Gagnants et perdants du libre-échange ; balance des paiements.
     activites:
-      - { semaine: 37, type: COURS, titre: "CORE, unité 18 — La nation et l'économie mondiale", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 37, type: COURS, titre: "CORE, unité 18 — La nation et l'économie mondiale", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/18.html", duree: 120 }
       - { semaine: 37, type: LECTURE, titre: "Baldwin, The Great Convergence — début", duree: 90 }
       - { semaine: 37, type: SYNTHESE, titre: "Fiche M9 : avantage comparatif", duree: 30 }
-      - { semaine: 38, type: COURS, titre: "Heckscher-Ohlin et nouvelle théorie du commerce (publications du CEPII)", lien: "http://www.cepii.fr/", duree: 120 }
+      - { semaine: 38, type: COURS, titre: "Heckscher-Ohlin et nouvelle théorie du commerce (publications du CEPII)", lien: "https://www.cepii.fr/CEPII/fr/publications/lettre.asp", duree: 120 }
       - { semaine: 38, type: LECTURE, titre: "The Great Convergence — suite", duree: 90 }
-      - { semaine: 38, type: PRATIQUE, titre: "Extraire les exportations françaises de UN Comtrade", lien: "https://comtradeplus.un.org/", duree: 60 }
+      - { semaine: 38, type: PRATIQUE, titre: "Extraire les exportations françaises de UN Comtrade", lien: "https://comtradeplus.un.org/TradeFlow", duree: 60 }
       - { semaine: 39, type: COURS, titre: "Gagnants et perdants du libre-échange ; balance des paiements", duree: 120 }
       - { semaine: 39, type: LECTURE, titre: "The Great Convergence — suite", duree: 90 }
       - { semaine: 39, type: PRATIQUE, titre: "Calculer l'indice de Balassa de la France sur une vingtaine de produits", duree: 60 }
@@ -402,7 +402,7 @@ modules:
       - Dépendances et goulets d'étranglement (semi-conducteurs, terres rares).
       - Politique industrielle, contrôles à l'export, coût de la relocalisation.
     activites:
-      - { semaine: 41, type: COURS, titre: "Les chaînes de valeur mondiales (rapports de l'OCDE)", lien: "https://www.oecd.org/", duree: 120 }
+      - { semaine: 41, type: COURS, titre: "Les chaînes de valeur mondiales (rapports de l'OCDE)", lien: "https://www.oecd.org/en/publications/indicators-on-global-value-chains_8502992f-en.html", duree: 120 }
       - { semaine: 41, type: LECTURE, titre: "Miller, La guerre des semi-conducteurs — début", duree: 90 }
       - { semaine: 42, type: COURS, titre: "Dépendances et goulets d'étranglement (DG Trésor, CEPII)", duree: 120 }
       - { semaine: 42, type: LECTURE, titre: "La guerre des semi-conducteurs — suite", duree: 90 }
@@ -443,12 +443,12 @@ modules:
       - Patrimoine contre revenu ; fiscalité et redistribution.
       - Institutions inclusives ou extractives ; théories de la justice sociale.
     activites:
-      - { semaine: 45, type: COURS, titre: "CORE, unité 19 — Les inégalités économiques", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 45, type: COURS, titre: "CORE, unité 19 — Les inégalités économiques", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/19.html", duree: 120 }
       - { semaine: 45, type: LECTURE, titre: "Piketty, Une brève histoire de l'égalité — début", duree: 90 }
-      - { semaine: 46, type: COURS, titre: "Replay du cours 2027 de Marc Fleurbaey au Collège de France", detail: "Égalité des chances, équité et durabilité.", lien: "https://www.college-de-france.fr/", duree: 120 }
+      - { semaine: 46, type: COURS, titre: "Replay du cours 2027 de Marc Fleurbaey au Collège de France", detail: "Égalité des chances, équité et durabilité.", lien: "https://www.college-de-france.fr/fr/chaire/marc-fleurbaey-avenir-commun-durable-chaire-annuelle", duree: 120 }
       - { semaine: 46, type: LECTURE, titre: "Une brève histoire de l'égalité — suite", duree: 90 }
-      - { semaine: 46, type: PRATIQUE, titre: "Tracer la part du top 10 % en France, aux États-Unis et en Suède depuis 1900", lien: "https://wid.world/", duree: 60 }
-      - { semaine: 47, type: COURS, titre: "CORE, unité 22 — Économie, politique et politiques publiques", lien: "https://www.core-econ.org/", duree: 120 }
+      - { semaine: 46, type: PRATIQUE, titre: "Tracer la part du top 10 % en France, aux États-Unis et en Suède depuis 1900", lien: "https://wid.world/data/", duree: 60 }
+      - { semaine: 47, type: COURS, titre: "CORE, unité 22 — Économie, politique et politiques publiques", lien: "https://books.core-econ.org/the-economy-v1/book/fr/text/22.html", duree: 120 }
       - { semaine: 47, type: LECTURE, titre: "Une brève histoire de l'égalité — suite", duree: 90 }
       - { semaine: 47, type: PRATIQUE, titre: "Confronter aux coefficients de Gini de l'Insee", duree: 60 }
       - { semaine: 48, type: LECTURE, titre: "Finir Piketty (Acemoglu et Robinson en contrepoint, en option)", duree: 90 }
@@ -481,10 +481,10 @@ modules:
       - Corrélation et causalité ; régression linéaire.
       - Expériences naturelles et différence de différences.
     activites:
-      - { semaine: 49, type: COURS, titre: "Mastering 'Metrics, chapitre 1 — Expériences aléatoires", detail: "Avec les vidéos associées de Marginal Revolution University.", lien: "https://mru.org/", duree: 120 }
+      - { semaine: 49, type: COURS, titre: "Mastering 'Metrics, chapitre 1 — Expériences aléatoires", detail: "Avec les vidéos associées de Marginal Revolution University.", lien: "https://mru.org/courses/mastering-econometrics", duree: 120 }
       - { semaine: 49, type: LECTURE, titre: "Angrist et Pischke, Mastering 'Metrics — chapitre 1", duree: 90 }
       - { semaine: 49, type: PRATIQUE, titre: "Charger les données de Card et Krueger (1992)", duree: 60 }
-      - { semaine: 50, type: COURS, titre: "Mastering 'Metrics, chapitre 2 — Régression", lien: "https://mru.org/", duree: 120 }
+      - { semaine: 50, type: COURS, titre: "Mastering 'Metrics, chapitre 2 — Régression", lien: "https://mru.org/courses/mastering-econometrics", duree: 120 }
       - { semaine: 50, type: LECTURE, titre: "Mastering 'Metrics — chapitre 2", duree: 90 }
       - { semaine: 50, type: PRATIQUE, titre: "Reproduire Card et Krueger en différence de différences", detail: "Salaire minimum dans la restauration rapide, New Jersey et Pennsylvanie.", duree: 60 }
       - { semaine: 51, type: COURS, titre: "Mastering 'Metrics, chapitre 5 — Différence de différences", duree: 90 }
@@ -510,7 +510,7 @@ evenements:
     titre: Leçon inaugurale de Marc Fleurbaey, « Société juste, société heureuse »
     debut: 2026-12-10T18:00
     lieu: Collège de France, Paris (et en ligne)
-    lien: https://www.college-de-france.fr/
+    lien: https://www.college-de-france.fr/fr/agenda/lecon-inaugurale/societe-juste-societe-heureuse
     pourquoi: "Lancement idéal : économie, bien-être et justice."
     modules: [M1]
   - cle: fleurbaey-cours-2027
@@ -518,7 +518,7 @@ evenements:
     debut: 2027-01-05T10:00
     fin: 2027-02-16T10:00
     lieu: Collège de France (replay), les mardis
-    lien: https://www.college-de-france.fr/
+    lien: https://www.college-de-france.fr/fr/chaire/marc-fleurbaey-avenir-commun-durable-chaire-annuelle/events
     pourquoi: À regarder en replay au moment du module inégalités.
     modules: [M11]
   - cle: mardis-ess
