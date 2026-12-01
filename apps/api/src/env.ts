@@ -23,7 +23,7 @@ function strongSecret(key: string): string {
 
 const isProduction = process.env.NODE_ENV === "production";
 /** Origines autorisées du front, séparées par des virgules. La première est l'adresse publique d'Acadmy. */
-const webOrigins = (process.env.WEB_ORIGIN ?? "http://localhost:8080")
+const webOrigins = (process.env.WEB_ORIGIN ?? "http://localhost:8088")
   .split(",")
   .map((v) => v.trim())
   .filter(Boolean)

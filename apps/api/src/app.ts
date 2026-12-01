@@ -67,7 +67,7 @@ export function buildApp() {
     return reply.code(status).send({ error: status < 500 ? err.message : "Erreur interne", ...(err instanceof HttpError && err.details ? { details: err.details } : {}) });
   });
 
-  app.get("/api/health", async () => ({ ok: true }));
+  app.get("/api/health", { logLevel: "silent" }, async () => ({ ok: true }));
   app.register(aiPublicRoutes);
 
   // Better Auth : on transmet la requête brute, sans parser le corps.
