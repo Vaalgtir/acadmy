@@ -1,0 +1,7 @@
+**/node_modules
+**/dist
+.git
+maquette
+uploads
+**/.env
+apps/api/src/generated

@@ -1,0 +1,21 @@
+{
+  "name": "acadmy",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Plateforme de suivi académique avec enseignant IA",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "test": "npm run test -w @acadmy/core && npm run test -w @acadmy/api",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "build": "npm run build -w @acadmy/web"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.3"
+  }
+}

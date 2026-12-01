@@ -1,0 +1,389 @@
+generator client {
+  provider     = "prisma-client"
+  output       = "../src/generated/prisma"
+  moduleFormat = "esm"
+}
+
+// L'URL de connexion est dans prisma.config.ts (Prisma 7).
+datasource db {
+  provider = "postgresql"
+}
+
+// ---------- Authentification (modèles attendus par Better Auth) ----------
+
+enum Role {
+  USER
+  ADMIN
+}
+
+model User {
+  id            String       @id
+  name          String
+  email         String       @unique
+  emailVerified Boolean      @default(false)
+  image         String?
+  role          Role         @default(USER)
+  createdAt     DateTime     @default(now())
+  updatedAt     DateTime     @updatedAt
+  sessions      Session[]
+  accounts      Account[]
+  aiTeacher     AiTeacher?
+  courses       Course[]
+  enrollments   Enrollment[]
+
+  @@map("user")
+}
+
+model Session {
+  id        String   @id
+  expiresAt DateTime
+  token     String   @unique
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+  ipAddress String?
+  userAgent String?
+  userId    String
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("session")
+}
+
+model Account {
+  id                    String    @id
+  accountId             String
+  providerId            String
+  userId                String
+  user                  User      @relation(fields: [userId], references: [id], onDelete: Cascade)
+  accessToken           String?
+  refreshToken          String?
+  idToken               String?
+  accessTokenExpiresAt  DateTime?
+  refreshTokenExpiresAt DateTime?
+  scope                 String?
+  password              String?
+  createdAt             DateTime  @default(now())
+  updatedAt             DateTime  @updatedAt
+
+  @@index([userId])
+  @@map("account")
+}
+
+model Verification {
+  id         String   @id
+  identifier String
+  value      String
+  expiresAt  DateTime
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  @@index([identifier])
+  @@map("verification")
+}
+
+// ---------- Enseignant IA ----------
+
+/// L'enseignant IA d'un utilisateur (Gribouille par défaut) : créé à l'inscription.
+model AiTeacher {
+  id        String       @id @default(cuid())
+  userId    String       @unique
+  user      User         @relation(fields: [userId], references: [id], onDelete: Cascade)
+  name      String       @default("Gribouille")
+  createdAt DateTime     @default(now())
+  tokens    AiToken[]
+  activity  AiActivity[]
+  reviews   Review[]
+}
+
+/// Jeton d'API de l'enseignant IA. Seul son empreinte SHA-256 est conservée.
+model AiToken {
+  id          String    @id @default(cuid())
+  aiTeacherId String
+  aiTeacher   AiTeacher @relation(fields: [aiTeacherId], references: [id], onDelete: Cascade)
+  hash        String    @unique
+  prefix      String
+  createdAt   DateTime  @default(now())
+  lastUsedAt  DateTime?
+  revokedAt   DateTime?
+
+  @@index([aiTeacherId])
+}
+
+/// Journal de ce que l'IA a fait (affiché dans la rubrique « Mon enseignant IA »).
+model AiActivity {
+  id          String    @id @default(cuid())
+  aiTeacherId String
+  aiTeacher   AiTeacher @relation(fields: [aiTeacherId], references: [id], onDelete: Cascade)
+  kind        String
+  summary     String
+  createdAt   DateTime  @default(now())
+
+  @@index([aiTeacherId, createdAt])
+}
+
+// ---------- Cours ----------
+
+enum Visibility {
+  PRIVATE
+  PUBLIC
+}
+
+model Course {
+  id                 String       @id @default(cuid())
+  slug               String       @unique
+  authorId           String
+  author             User         @relation(fields: [authorId], references: [id], onDelete: Cascade)
+  title              String
+  summary            String
+  description        String?
+  visibility         Visibility   @default(PRIVATE)
+  weekCount          Int
+  hoursPerWeek       Float?
+  suggestedStart     String?
+  sourceUrl          String?
+  /// Pauses, semaines allégées, livres : petites listes figées à l'import.
+  pauses             Json         @default("[]")
+  lightWeeks         Json         @default("[]")
+  books              Json         @default("[]")
+  /// Le fichier importé, tel que validé (relu par l'IA pour corriger).
+  source             Json
+  version            Int          @default(1)
+  archived           Boolean      @default(false)
+  createdAt          DateTime     @default(now())
+  updatedAt          DateTime     @updatedAt
+  modules            Module[]
+  events             Event[]
+  milestones         Milestone[]
+  enrollments        Enrollment[]
+
+  @@index([visibility])
+}
+
+model Module {
+  id          String       @id @default(cuid())
+  courseId    String
+  course      Course       @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  code        String
+  title       String
+  group       String?
+  weekFrom    Int
+  weekTo      Int
+  objectives  Json         @default("[]")
+  position    Int
+  archived    Boolean      @default(false)
+  activities  Activity[]
+  assignments Assignment[]
+
+  @@unique([courseId, code])
+}
+
+enum ActivityType {
+  COURS
+  LECTURE
+  PRATIQUE
+  SYNTHESE
+}
+
+model Activity {
+  id         String             @id @default(cuid())
+  moduleId   String
+  module     Module             @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  key        String
+  week       Int
+  type       ActivityType
+  title      String
+  detail     String?
+  link       String?
+  minutes    Int?
+  position   Int
+  progresses ActivityProgress[]
+
+  @@unique([moduleId, key])
+  @@index([moduleId, week])
+}
+
+enum AssignmentType {
+  FICHE
+  NOTEBOOK
+  POINT_ETAPE
+  ESSAI
+  NOTES_CONFERENCE
+  AUTRE
+}
+
+model Assignment {
+  id           String         @id @default(cuid())
+  moduleId     String
+  module       Module         @relation(fields: [moduleId], references: [id], onDelete: Cascade)
+  key          String
+  title        String
+  type         AssignmentType
+  instructions String
+  criteria     Json           @default("[]")
+  dueWeek      Int
+  dueDay       Int            @default(7)
+  maxScore     Int            @default(20)
+  archived     Boolean        @default(false)
+  submissions  Submission[]
+
+  @@unique([moduleId, key])
+}
+
+model Event {
+  id          String            @id @default(cuid())
+  courseId    String
+  course      Course            @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  key         String
+  title       String
+  start       String
+  end         String?
+  place       String?
+  link        String?
+  uncertain   Boolean           @default(false)
+  why         String?
+  moduleCodes Json              @default("[]")
+  attendances EventAttendance[]
+
+  @@unique([courseId, key])
+}
+
+model Milestone {
+  id       String @id @default(cuid())
+  courseId String
+  course   Course @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  week     Int
+  day      Int    @default(1)
+  title    String
+  position Int
+}
+
+// ---------- Suivi d'un apprenant ----------
+
+enum EnrollmentStatus {
+  ACTIVE
+  DONE
+  DROPPED
+}
+
+model Enrollment {
+  id          String             @id @default(cuid())
+  userId      String
+  user        User               @relation(fields: [userId], references: [id], onDelete: Cascade)
+  courseId    String
+  course      Course             @relation(fields: [courseId], references: [id], onDelete: Cascade)
+  /// Lundi de démarrage, « AAAA-MM-JJ ».
+  startDate   String
+  status      EnrollmentStatus   @default(ACTIVE)
+  createdAt   DateTime           @default(now())
+  activities  ActivityProgress[]
+  attendances EventAttendance[]
+  submissions Submission[]
+
+  @@unique([userId, courseId])
+}
+
+model ActivityProgress {
+  enrollmentId String
+  enrollment   Enrollment @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  activityId   String
+  activity     Activity   @relation(fields: [activityId], references: [id], onDelete: Cascade)
+  doneAt       DateTime   @default(now())
+
+  @@id([enrollmentId, activityId])
+}
+
+enum AttendanceStatus {
+  PREVU
+  INSCRIT
+  ASSISTE
+  REPLAY
+}
+
+model EventAttendance {
+  enrollmentId String
+  enrollment   Enrollment       @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  eventId      String
+  event        Event            @relation(fields: [eventId], references: [id], onDelete: Cascade)
+  status       AttendanceStatus
+  notes        String?
+  updatedAt    DateTime         @updatedAt
+
+  @@id([enrollmentId, eventId])
+}
+
+// ---------- Rendus et corrections ----------
+
+enum SubmissionStatus {
+  BROUILLON
+  RENDU
+  VALIDE
+  A_REVOIR
+}
+
+/// Le rendu d'un apprenant pour un devoir : un brouillon courant et l'historique des versions rendues.
+model Submission {
+  id           String              @id @default(cuid())
+  enrollmentId String
+  enrollment   Enrollment          @relation(fields: [enrollmentId], references: [id], onDelete: Cascade)
+  assignmentId String
+  assignment   Assignment          @relation(fields: [assignmentId], references: [id], onDelete: Cascade)
+  status       SubmissionStatus    @default(BROUILLON)
+  content      String              @default("")
+  links        Json                @default("[]")
+  version      Int                 @default(0)
+  updatedAt    DateTime            @updatedAt
+  createdAt    DateTime            @default(now())
+  attachments  Attachment[]
+  versions     SubmissionVersion[]
+
+  @@unique([enrollmentId, assignmentId])
+  @@index([status])
+}
+
+model SubmissionVersion {
+  id            String     @id @default(cuid())
+  submissionId  String
+  submission    Submission @relation(fields: [submissionId], references: [id], onDelete: Cascade)
+  number        Int
+  content       String
+  links         Json       @default("[]")
+  attachmentIds Json       @default("[]")
+  submittedAt   DateTime   @default(now())
+  review        Review?
+
+  @@unique([submissionId, number])
+}
+
+model Attachment {
+  id           String     @id @default(cuid())
+  submissionId String
+  submission   Submission @relation(fields: [submissionId], references: [id], onDelete: Cascade)
+  name         String
+  mime         String
+  size         Int
+  path         String
+  /// Retirée du brouillon mais conservée car une version rendue la cite.
+  detached     Boolean    @default(false)
+  createdAt    DateTime   @default(now())
+}
+
+enum Verdict {
+  VALIDE
+  A_REVOIR
+  INCOMPRIS
+}
+
+model Review {
+  id          String            @id @default(cuid())
+  versionId   String            @unique
+  version     SubmissionVersion @relation(fields: [versionId], references: [id], onDelete: Cascade)
+  aiTeacherId String?
+  aiTeacher   AiTeacher?        @relation(fields: [aiTeacherId], references: [id], onDelete: SetNull)
+  score       Float?
+  verdict     Verdict
+  feedback    String
+  strengths   Json              @default("[]")
+  toImprove   Json              @default("[]")
+  furtherGoing String?
+  createdAt   DateTime          @default(now())
+}
